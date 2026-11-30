@@ -17,8 +17,10 @@ if(nav&&!nav.querySelector('a[href="/archive/"]')){
  const a=document.createElement("a");a.href="/archive/";a.textContent="Archive";
  const before=nav.querySelector('a[href="/guides/"]');nav.insertBefore(a,before||null);
 }
+
+if(nav&&!nav.querySelector('a[href="/creator-tools/"]')){const a=document.createElement("a");a.href="/creator-tools/";a.textContent="Creator Tools";const before=nav.querySelector('a[href="/guides/"]');nav.insertBefore(a,before||null);}
 const e=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-const sectionName=s=>({bots:"Bots",persona:"Personas",lorebook:"Lorebooks",group:"Group / Multi-Character",rulebook:"Rulebooks",qol:"DragonScript QoL",archive:"SpicyChat Archive",llm:"LLM Guides"}[s]||s);
+const sectionName=s=>({bots:"Bots",persona:"Personas",lorebook:"Lorebooks",group:"Group / Multi-Character",rulebook:"Rulebooks",qol:"DragonScript QoL",archive:"SpicyChat Archive",sct:"Creator Tools",llm:"LLM Guides"}[s]||s);
 const card=x=>{
  const href=x.pageUrl||"#";
  const review=x.lastReviewed?'<div class="meta">Content reviewed '+e(x.lastReviewed)+'</div>':"";
@@ -41,7 +43,7 @@ q?.addEventListener("input",refresh);f?.addEventListener("change",refresh);refre
 const ref=document.querySelector("[data-reference]");
 if(ref){
  const all=[]; const seen=new Set();
- g.forEach(x=>(x.sources||[]).forEach(s=>{if(!seen.has(s.url)){seen.add(s.url);all.push({title:s.title,url:s.url,section:x.section,sourceKind:x.sourceType==="official"?"official":s.url.startsWith("/llm/originals/")?"llm":"discord"})}}));
- ref.innerHTML=all.map(s=>'<a class="reference-card" href="'+e(s.url)+'" target="_blank" rel="noopener"><span class="badge community">'+(s.sourceKind==="official"?"Official docs":s.sourceKind==="llm"?"Hunter LLM guide":"Discord source")+'</span><strong>'+e(s.title)+'</strong><small>'+e(sectionName(s.section))+' · '+(s.sourceKind==="official"?"documentation":s.sourceKind==="llm"?"original file":"original thread")+' ↗</small></a>').join("");
+ g.forEach(x=>(x.sources||[]).forEach(s=>{if(!seen.has(s.url)){seen.add(s.url);all.push({title:s.title,url:s.url,section:x.section,sourceKind:s.url.startsWith("https://docs.spicychat.ai/")?"official":s.url.startsWith("/llm/originals/")?"llm":s.url.includes("discord.com/channels/")?"discord":"project"})}}));
+ ref.innerHTML=all.map(s=>'<a class="reference-card" href="'+e(s.url)+'" target="_blank" rel="noopener"><span class="badge community">'+(s.sourceKind==="official"?"Official docs":s.sourceKind==="llm"?"Hunter LLM guide":s.sourceKind==="discord"?"Discord source":"Source")+'</span><strong>'+e(s.title)+'</strong><small>'+e(sectionName(s.section))+' · '+(s.sourceKind==="official"?"documentation":s.sourceKind==="llm"?"original file":s.sourceKind==="discord"?"original thread":"reference")+' ↗</small></a>').join("");
 }
 })();

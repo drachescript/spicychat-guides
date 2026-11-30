@@ -30,12 +30,14 @@ if(nav&&!nav.querySelector('a[href="/archive/"]')){
  const a=document.createElement("a");a.href="/archive/";a.textContent="Archive";
  const before=nav.querySelector('a[href="/guides/"]');nav.insertBefore(a,before||null);
 }
+
+if(nav&&!nav.querySelector('a[href="/creator-tools/"]')){const a=document.createElement("a");a.href="/creator-tools/";a.textContent="Creator Tools";const before=nav.querySelector('a[href="/guides/"]');nav.insertBefore(a,before||null);}
 const sourceLinks=srcs.map(s=>'<a href="'+e(s.url)+'" target="_blank" rel="noopener">'+e(s.title)+' ↗</a>').join("");
 const displayDate=value=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(value||""))return null;const [y,m,d]=value.split("-");return new Date(Date.UTC(Number(y),Number(m)-1,Number(d),12)).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric",year:"numeric"});};
 const lastReview=displayDate(meta.lastReviewed);
 const officialReview=displayDate(meta.officialChecked);
 const sourceCategories=[];
-if(qolGuide)sourceCategories.push("DragonScript project documentation and source");
+if(qolGuide||meta.section==="sct"||meta.section==="archive")sourceCategories.push("DragonScript project documentation and source");
 if(srcs.some(x=>x.sourceType==="official"||String(x.url||"").startsWith("https://docs.spicychat.ai/")))sourceCategories.push("official documentation");
 if(srcs.some(x=>String(x.url||"").startsWith("/llm/originals/")))sourceCategories.push("original reference files");
 if(srcs.some(x=>discordSource(x)))sourceCategories.push("community discussion");

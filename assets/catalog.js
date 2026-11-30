@@ -850,10 +850,14 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.0 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.0"
+      },
+      {
+        "title": "SpicyChat QoL v0.3.6 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
       }
     ],
     "originalArchive": "/assets/originals/lorebook-basics.json",
-    "lastReviewed": "2026-11-26",
+    "lastReviewed": "2026-11-29",
     "officialChecked": "2026-11-18",
     "relatedIds": [
       "lorebook-advanced",
@@ -1148,10 +1152,14 @@ window.GUIDES=[
         "title": "Official Rulebooks — Common recipes",
         "url": "https://docs.spicychat.ai/product-guides/rulebooks/common-recipes",
         "sourceType": "official"
+      },
+      {
+        "title": "SpicyChat QoL v0.3.6 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-25",
+    "lastReviewed": "2026-11-29",
     "officialChecked": "2026-11-25",
     "relatedIds": [
       "rulebook-templates",
@@ -1771,19 +1779,21 @@ window.GUIDES=[
     "subsection": "Extension & APK",
     "status": "reviewed",
     "label": "Independent QoL guide",
-    "desc": "Complete QoL v0.3 walkthrough: installation, quick setup, creator tools, resumable exports, recovery, Lorebooks, backups, sync and performance.",
+    "desc": "Complete QoL v0.3.6 walkthrough: setup, creators, Memory Manager, Token Optimizer, exports, Rulebooks, backups, Android and SCT.",
     "pageUrl": "/qol/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-26",
+    "lastReviewed": "2026-11-29",
     "relatedIds": [
+      "sct-start",
+      "archive-creation-research",
+      "archive-for-dummies",
       "story-continuity",
       "memory-context",
       "lorebook-basics",
       "rulebook-integration",
       "chat-appearance",
-      "archive-guide",
-      "archive-for-dummies"
+      "archive-guide"
     ],
     "sources": [
       {
@@ -1825,6 +1835,14 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.0 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.0"
+      },
+      {
+        "title": "SpicyChat QoL v0.3.6 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      },
+      {
+        "title": "Android v0.1.59",
+        "url": "https://github.com/drachescript/spicychat-qol-android/releases/tag/v0.1.59"
       }
     ],
     "officialChecked": "2026-11-19"
@@ -1978,12 +1996,13 @@ window.GUIDES=[
     "subsection": "Browsing & Recovery",
     "status": "reviewed",
     "label": "Independent Archive guide",
-    "desc": "finding archived bots and old versions, understanding statuses, using Recovery Lab, Lorebook and Rulebook history, and connecting Archive to QoL.",
+    "desc": "Historical records, recovery, Lorebooks, Rulebooks and new Archive creation research.",
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-19",
+    "lastReviewed": "2026-11-29",
     "relatedIds": [
+      "archive-creation-research",
       "archive-for-dummies",
       "dragonscript-qol",
       "importing-characters",
@@ -2011,6 +2030,10 @@ window.GUIDES=[
       {
         "title": "Archive Blocking Presets documentation",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/block-presets/README.md"
+      },
+      {
+        "title": "Archive creation optimization research",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/character-optimization-research.md"
       }
     ]
   },
@@ -2056,11 +2079,11 @@ window.GUIDES=[
     "subsection": "Finding & Recovery",
     "status": "reviewed",
     "label": "Beginner walkthrough",
-    "desc": "Find and rebuild a missing bot, with QoL v0.3 recovery presets, saved chat exports and Recovery Lab evidence.",
+    "desc": "Find and rebuild a missing bot with QoL v0.3.6, recovery presets, export checkpoints, and Recovery Lab evidence.",
     "pageUrl": "/archive/for-dummies/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-26",
+    "lastReviewed": "2026-11-29",
     "relatedIds": [
       "archive-guide",
       "importing-characters",
@@ -2096,6 +2119,245 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.0 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.0"
+      },
+      {
+        "title": "SpicyChat QoL v0.3.6 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      }
+    ]
+  },
+  {
+    "id": "archive-creation-research",
+    "title": "Character Optimization & Creation Research",
+    "kind": "human",
+    "section": "archive",
+    "subsection": "Creation Research",
+    "status": "changes-often",
+    "label": "Archive guide",
+    "desc": "Understand Archive statistics, tokenizer estimates, safe optimization, and original planning templates without copying bots.",
+    "pageUrl": "/archive/creation-research/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "dragonscript-qol",
+      "archive-guide",
+      "sct-assistant",
+      "bot-plist-prose",
+      "lorebook-context"
+    ],
+    "sources": [
+      {
+        "title": "Archive optimization research methodology",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/character-optimization-research.md"
+      },
+      {
+        "title": "Public optimization guide JSON",
+        "url": "https://spicychatarchive.drache.uk/data/character-optimization-guide.json"
+      },
+      {
+        "title": "Creation Assistant integration",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/creation-assistant-integration.md"
+      }
+    ]
+  },
+  {
+    "id": "sct-start",
+    "title": "Creator Tools — Getting Started",
+    "kind": "human",
+    "section": "sct",
+    "subsection": "Getting Started",
+    "status": "changes-often",
+    "label": "Creator Tools guide",
+    "desc": "What SCT is, sign-in, personal projects, safe manual workflows and the current alpha limitations.",
+    "pageUrl": "/creator-tools/getting-started/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "sct-workspaces",
+      "sct-editors",
+      "sct-library",
+      "dragonscript-qol"
+    ],
+    "sources": [
+      {
+        "title": "Creator Tools website",
+        "url": "https://spicychat-creatortools.drache.uk/"
+      },
+      {
+        "title": "DragonScript project homepage",
+        "url": "https://spicychat.drache.uk/"
+      },
+      {
+        "title": "QoL release and integration",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      }
+    ]
+  },
+  {
+    "id": "sct-workspaces",
+    "title": "Creator Tools — Workspaces & Collaboration",
+    "kind": "human",
+    "section": "sct",
+    "subsection": "Collaboration",
+    "status": "changes-often",
+    "label": "Creator Tools guide",
+    "desc": "Private personal workspaces, invitations, shared roles, visibility and collaborative review.",
+    "pageUrl": "/creator-tools/workspaces/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "sct-start",
+      "sct-versions",
+      "sct-library"
+    ],
+    "sources": [
+      {
+        "title": "Creator Tools website and in-app Guide",
+        "url": "https://spicychat-creatortools.drache.uk/"
+      }
+    ]
+  },
+  {
+    "id": "sct-editors",
+    "title": "Creator Tools — Chatbot, Lorebook, Rulebook & Group Editors",
+    "kind": "human",
+    "section": "sct",
+    "subsection": "Creation Editors",
+    "status": "changes-often",
+    "label": "Creator Tools guide",
+    "desc": "Field-aware authoring, native limits, previews, validation and manual testing.",
+    "pageUrl": "/creator-tools/editors/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "sct-start",
+      "sct-library",
+      "sct-versions",
+      "bot-creation",
+      "rulebook-basics"
+    ],
+    "sources": [
+      {
+        "title": "Creator Tools website and in-app Guide",
+        "url": "https://spicychat-creatortools.drache.uk/"
+      },
+      {
+        "title": "Official chatbot creation",
+        "url": "https://docs.spicychat.ai/product-guides/creating-chatbots"
+      },
+      {
+        "title": "Official Lorebooks",
+        "url": "https://docs.spicychat.ai/product-guides/lorebook"
+      },
+      {
+        "title": "Official Rulebooks",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks"
+      },
+      {
+        "title": "Official Group Chat",
+        "url": "https://docs.spicychat.ai/product-guides/group-chat"
+      }
+    ]
+  },
+  {
+    "id": "sct-library",
+    "title": "Creator Tools — Creation Library & Backups",
+    "kind": "human",
+    "section": "sct",
+    "subsection": "Import & Export",
+    "status": "changes-often",
+    "label": "Creator Tools guide",
+    "desc": "Import older and indexed QoL backup ZIPs, JSON, coverage, duplicates, partial jobs and portable exports.",
+    "pageUrl": "/creator-tools/library/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "sct-start",
+      "sct-versions",
+      "sct-workspaces",
+      "dragonscript-qol"
+    ],
+    "sources": [
+      {
+        "title": "Creator Tools website and Creation Library",
+        "url": "https://spicychat-creatortools.drache.uk/"
+      },
+      {
+        "title": "QoL v0.3.6 bulk backup release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      },
+      {
+        "title": "QoL My Creations backup source",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/main/content/my-creations-backup.js"
+      }
+    ]
+  },
+  {
+    "id": "sct-versions",
+    "title": "Creator Tools — Drafts, Revisions, Associations & Releases",
+    "kind": "human",
+    "section": "sct",
+    "subsection": "Versions & Releases",
+    "status": "changes-often",
+    "label": "Creator Tools guide",
+    "desc": "Review changes, preserve originals, restore revisions, resolve native associations and publish manually.",
+    "pageUrl": "/creator-tools/versions/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "sct-library",
+      "sct-editors",
+      "sct-workspaces",
+      "sct-start"
+    ],
+    "sources": [
+      {
+        "title": "Creator Tools website and in-app Guide",
+        "url": "https://spicychat-creatortools.drache.uk/"
+      },
+      {
+        "title": "QoL changelog and local integration",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/main/CHANGELOG.md"
+      }
+    ]
+  },
+  {
+    "id": "sct-assistant",
+    "title": "Creator Tools — Creation Assistant & Inspiration",
+    "kind": "human",
+    "section": "sct",
+    "subsection": "Creation Research",
+    "status": "changes-often",
+    "label": "Creator Tools guide",
+    "desc": "Archive-powered original templates, lexical matching, evidence limits and no AI generation.",
+    "pageUrl": "/creator-tools/assistant/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-11-29",
+    "relatedIds": [
+      "archive-creation-research",
+      "sct-start",
+      "sct-editors",
+      "bot-creation"
+    ],
+    "sources": [
+      {
+        "title": "Archive Creation Assistant consumer contract",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/creation-assistant-integration.md"
+      },
+      {
+        "title": "Static public manifest",
+        "url": "https://spicychatarchive.drache.uk/data/creation-assistant/manifest.json"
+      },
+      {
+        "title": "Creator Tools website",
+        "url": "https://spicychat-creatortools.drache.uk/"
       }
     ]
   }
