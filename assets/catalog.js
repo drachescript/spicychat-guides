@@ -1819,12 +1819,13 @@ window.GUIDES=[
     "subsection": "Extension & APK",
     "status": "reviewed",
     "label": "Independent QoL guide",
-    "desc": "Complete QoL v0.3.6 walkthrough: setup, creators, Memory Manager, Token Optimizer, exports, Rulebooks, backups, Android and SCT.",
+    "desc": "Complete QoL v0.3.8 guide: setup, creator tools, exports, Memory, Token Optimizer, Your Stats, backups and Android.",
     "pageUrl": "/qol/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-29",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
+      "qol-your-stats",
       "sct-start",
       "archive-creation-research",
       "archive-for-dummies",
@@ -1883,6 +1884,14 @@ window.GUIDES=[
       {
         "title": "Android v0.1.59",
         "url": "https://github.com/drachescript/spicychat-qol-android/releases/tag/v0.1.59"
+      },
+      {
+        "title": "QoL v0.3.8",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.8"
+      },
+      {
+        "title": "Android v0.1.61",
+        "url": "https://github.com/drachescript/spicychat-qol-android/releases/tag/v0.1.61"
       }
     ],
     "officialChecked": "2026-11-19"
@@ -2040,7 +2049,7 @@ window.GUIDES=[
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-29",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "archive-creation-research",
       "archive-for-dummies",
@@ -2074,6 +2083,14 @@ window.GUIDES=[
       {
         "title": "Archive creation optimization research",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/character-optimization-research.md"
+      },
+      {
+        "title": "Archive media policy",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/media-backup.md"
+      },
+      {
+        "title": "QoL v0.3.8",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.8"
       }
     ]
   },
@@ -2123,7 +2140,7 @@ window.GUIDES=[
     "pageUrl": "/archive/for-dummies/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-29",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "archive-guide",
       "importing-characters",
@@ -2163,6 +2180,14 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.6 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      },
+      {
+        "title": "Archive media policy",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/media-backup.md"
+      },
+      {
+        "title": "QoL v0.3.8",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.8"
       }
     ]
   },
@@ -2411,6 +2436,40 @@ window.GUIDES=[
       {
         "title": "Creator Tools website",
         "url": "https://spicychat-creatortools.drache.uk/"
+      }
+    ]
+  },
+  {
+    "id": "qol-your-stats",
+    "title": "Your Stats — Activity, History & Personal Statistics",
+    "desc": "Account-specific history, Research Export imports, activity calendar, generation evidence, model comparisons, privacy and limitations.",
+    "kind": "human",
+    "section": "qol",
+    "subsection": "Statistics & History",
+    "status": "changes-often",
+    "label": "QoL guide",
+    "pageUrl": "/qol/your-stats/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-12-01",
+    "relatedIds": [
+      "dragonscript-qol",
+      "archive-for-dummies",
+      "models-settings",
+      "memory-context"
+    ],
+    "sources": [
+      {
+        "title": "QoL v0.3.8 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.8"
+      },
+      {
+        "title": "Your Stats dashboard source",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/main/your-stats.html"
+      },
+      {
+        "title": "QoL changelog",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/main/CHANGELOG.md"
       }
     ]
   }
