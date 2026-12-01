@@ -131,7 +131,7 @@ window.GUIDES=[
         "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-11-25",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "importing-characters",
       "bot-fields",
@@ -621,7 +621,7 @@ window.GUIDES=[
         "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-11-18",
+    "lastReviewed": "2026-12-01",
     "officialChecked": "2026-11-18",
     "relatedIds": [
       "lorebook-context",
@@ -952,7 +952,7 @@ window.GUIDES=[
         "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-11-18",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "lorebook-troubleshoot",
       "memory-context",
@@ -1172,11 +1172,15 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.6 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      },
+      {
+        "title": "Official import/export and AI Skill",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai"
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-29",
-    "officialChecked": "2026-11-25",
+    "lastReviewed": "2026-12-01",
+    "officialChecked": "2026-12-01",
     "relatedIds": [
       "rulebook-templates",
       "lorebook-rpg-systems",
@@ -1350,14 +1354,18 @@ window.GUIDES=[
         "title": "Official Rulebooks — Common recipes",
         "url": "https://docs.spicychat.ai/product-guides/rulebooks/common-recipes",
         "sourceType": "official"
+      },
+      {
+        "title": "Official movement rules",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/making-meters-move"
       }
     ],
     "kind": "human",
     "label": "Guide",
     "status": "needs-review",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-25",
-    "officialChecked": "2026-11-25",
+    "lastReviewed": "2026-12-01",
+    "officialChecked": "2026-12-01",
     "relatedIds": [
       "rulebook-basics",
       "rpg-bots"
@@ -1554,11 +1562,15 @@ window.GUIDES=[
       {
         "title": "Rulebooks Explore — public examples",
         "url": "https://spicychat.ai/rulebooks/explore"
+      },
+      {
+        "title": "Official import/export and AI Skill",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai"
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-25",
-    "officialChecked": "2026-11-25",
+    "lastReviewed": "2026-12-01",
+    "officialChecked": "2026-12-01",
     "relatedIds": [
       "rulebook-basics",
       "rulebook-integration",
@@ -1604,11 +1616,23 @@ window.GUIDES=[
       {
         "title": "SpicyChat staff reply, November 19, 2026",
         "url": "https://www.reddit.com/r/SpicyChatAI/comments/1xztj82/comment/19sv0h1qao5hf/"
+      },
+      {
+        "title": "Official Meters",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/meters"
+      },
+      {
+        "title": "Official movement rules",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/making-meters-move"
+      },
+      {
+        "title": "Official import/export and AI Skill",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai"
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-25",
-    "officialChecked": "2026-11-25",
+    "lastReviewed": "2026-12-01",
+    "officialChecked": "2026-12-01",
     "relatedIds": [
       "rulebook-advanced",
       "lorebook-sharing",
@@ -2154,7 +2178,7 @@ window.GUIDES=[
     "pageUrl": "/archive/creation-research/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-29",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "dragonscript-qol",
       "archive-guide",
@@ -2248,7 +2272,7 @@ window.GUIDES=[
     "pageUrl": "/creator-tools/editors/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-29",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "sct-start",
       "sct-library",
@@ -2276,8 +2300,21 @@ window.GUIDES=[
       {
         "title": "Official Group Chat",
         "url": "https://docs.spicychat.ai/product-guides/group-chat"
+      },
+      {
+        "title": "Official Meters",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/meters"
+      },
+      {
+        "title": "Official movement rules",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/making-meters-move"
+      },
+      {
+        "title": "Official import/export and AI Skill",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai"
       }
-    ]
+    ],
+    "officialChecked": "2026-12-01"
   },
   {
     "id": "sct-library",
