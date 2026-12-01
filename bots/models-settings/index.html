@@ -1,1 +1,90 @@
-<!doctype html><html lang="en"><head><link rel="icon" type="image/jpeg" href="https://spicychatqol.drache.uk/assets/icons/full_icon.jpg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guide · SpicyChat Guides</title><link rel="stylesheet" href="/assets/style.css"></head><body><header class="topbar"><div class="wrap nav"><a class="brand" href="/"><span class="mark">SG</span><span><strong>SpicyChat Guides</strong><small>community-maintained guides & reference</small></span></a><nav class="links"><a href="/qol/">QoL</a><a href="/archive/">Archive</a><a href="/">Home</a><a href="/bots/">Bots</a><a href="/persona/">Personas</a><a href="/lorebook/">Lorebooks</a><a href="/rulebook/">Rulebooks</a><a href="/group/">Group</a><a href="/guides/">All Guides</a><a href="/llm/">LLM</a><a href="/reference/">Sources</a></nav></div></header><main data-guide-page><section class="section"><div class="article-wrap"><p class="notice">loading guide… if this stays empty, please reload or check that JavaScript is enabled.</p></div></section></main><script>window.GUIDE_ID="models-settings"</script><script src="/assets/catalog.js"></script><script src="/assets/content-bots-systems.js"></script><script src="/assets/guide-render.js"></script></body></html>
+<!doctype html><html lang="en"><head><link rel="icon" type="image/jpeg" href="https://spicychatqol.drache.uk/assets/icons/full_icon.jpg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Choosing a Model &amp; Generation Settings · SpicyChat Guides</title><link rel="stylesheet" href="/assets/style.css"></head><body><header class="topbar"><div class="wrap nav"><a class="brand" href="/"><span class="mark">SG</span><span><strong>SpicyChat Guides</strong><small>community-maintained guides & reference</small></span></a><nav class="links"><a href="/qol/">QoL</a><a href="/archive/">Archive</a><a href="/">Home</a><a href="/bots/">Bots</a><a href="/persona/">Personas</a><a href="/lorebook/">Lorebooks</a><a href="/rulebook/">Rulebooks</a><a href="/group/">Group</a><a href="/guides/">All Guides</a><a href="/llm/">LLM</a><a href="/reference/">Sources</a></nav></div></header><main data-guide-page><section class="article-head"><div class="article-wrap"><span class="eyebrow">Community guide</span><h1>Choosing a Model &amp; Generation Settings</h1><p class="summary">Compare chat models by tier, context and writing style; choose settings and test your bot.</p></div></section><div class="article-wrap"><article class="article-body">
+<h2 id="intro">there's no one best model or perfect preset</h2>
+<p>different models work better for different chats. someone might love a certain model for slow-burn RP, and somebody else might hate the way it handles combat or multiple characters. that's normal.</p>
+<p>model names and subscriptions change, so the comparison below is a dated starting point, not a permanent best-model ranking.</p>
+<h2 id="where">where do you change them?</h2>
+<p>open a chat, use the top-right <strong>⋮ → Generation Settings</strong>, then change the Inference Model or available settings. some advanced controls depend on your plan.</p>
+<h2 id="model-comparison">Chat model comparison — at a glance</h2>
+<p>New to SpicyChat? Start here. The tables group models by the lowest subscription tier documented for access. Higher tiers also have access to the lower-tier choices. The size and model context ceiling are platform-listed specifications, not a score or the amount of chat history guaranteed to be remembered. Writing strengths are short summaries of the platform descriptions, not independent benchmark results.</p>
+<p><strong>Source check: December 1, 2026.</strong> The <a href="https://docs.spicychat.ai/product-guides/premium-features/ai-models">official AI Models page</a> explicitly warns that its list can lag behind the live selector. The 24 entries below without a dagger are documented there; two additional announced models are marked †. This is not a verified exhaustive live picker capture. If a model has been retired, renamed or restricted, the in-chat selector is authoritative.</p>
+<h3>Everyone</h3><table><thead><tr><th>Model</th><th>Size</th><th>Model context ceiling</th><th>Try it for</th></tr></thead><tbody><tr><td><strong>Default</strong></td><td>26B</td><td>32K</td><td>General-purpose baseline</td></tr>
+<tr><td><strong>Zeta G4</strong></td><td>26B</td><td>16K</td><td>Everyday dialogue and pacing</td></tr>
+<tr><td><strong>Lyra Spiced</strong></td><td>8B</td><td>16K</td><td>Simple, lightweight roleplay</td></tr>
+<tr><td><strong>Stheno</strong></td><td>8B</td><td>8K</td><td>Character-focused stories</td></tr>
+<tr><td><strong>Squelching Fantasies</strong></td><td>8B</td><td>16K</td><td>Expressive, stylized narration</td></tr>
+<tr><td><strong>SpicedQ3 A3B</strong></td><td>30B</td><td>16K</td><td>Lively multilingual dialogue</td></tr></tbody></table>
+<h3>Get A Taste and above</h3><table><thead><tr><th>Model</th><th>Size</th><th>Model context ceiling</th><th>Try it for</th></tr></thead><tbody><tr><td><strong>Magnum 12B</strong></td><td>12B</td><td>16K</td><td>Worldbuilding and descriptions</td></tr>
+<tr><td><strong>Magnum Diamond 24B</strong></td><td>24B</td><td>16K</td><td>Vivid scenes, multiple characters</td></tr></tbody></table>
+<h3>True Supporter and above</h3><table><thead><tr><th>Model</th><th>Size</th><th>Model context ceiling</th><th>Try it for</th></tr></thead><tbody><tr><td><strong>Lyra 12B V4</strong></td><td>12B</td><td>16K</td><td>Multilingual, longer stories</td></tr>
+<tr><td><strong>Codex 24B</strong></td><td>24B</td><td>16K</td><td>Plot progression and character voice</td></tr>
+<tr><td><strong>Shimizu 24B</strong></td><td>24B</td><td>16K</td><td>Single-character development</td></tr>
+<tr><td><strong>Qwen3 235B 2507</strong></td><td>235B</td><td>16K</td><td>Reflective, emotional narration</td></tr>
+<tr><td><strong>Qwen3 235B — Wildcard</strong></td><td>235B</td><td>16K</td><td>Unexpected story directions</td></tr>
+<tr><td><strong>GLM 5.3 Flash †</strong></td><td>Not confirmed</td><td>Not confirmed</td><td>Banter and concise dialogue</td></tr></tbody></table>
+<h3>I'm All In</h3><table><thead><tr><th>Model</th><th>Size</th><th>Model context ceiling</th><th>Try it for</th></tr></thead><tbody><tr><td><strong>SpicyXL 132B</strong></td><td>132B</td><td>16K</td><td>Tension and ensemble scenes</td></tr>
+<tr><td><strong>Qwen Plus Character</strong></td><td>Not disclosed</td><td>32K</td><td>Character consistency</td></tr>
+<tr><td><strong>Skyli Seed</strong></td><td>Not disclosed</td><td>16K</td><td>Gentle, introspective storytelling</td></tr>
+<tr><td><strong>Glam 4.6</strong></td><td>355B</td><td>32K</td><td>General-purpose roleplay</td></tr>
+<tr><td><strong>Glam Arcturus</strong></td><td>355B</td><td>32K</td><td>Focused plot and dialogue</td></tr>
+<tr><td><strong>Glam 5.1</strong></td><td>744B</td><td>32K</td><td>Story momentum and ensemble scenes</td></tr>
+<tr><td><strong>Minimax Text 01</strong></td><td>456B</td><td>16K</td><td>Character-driven dramatic pacing</td></tr>
+<tr><td><strong>Kimi K2</strong></td><td>1024B</td><td>16K</td><td>Expressive, novel-like narration</td></tr>
+<tr><td><strong>DeepSeek V3</strong></td><td>671B</td><td>32K</td><td>Bold, creative plot development</td></tr>
+<tr><td><strong>DeepSeek V3 — Wildcard</strong></td><td>671B</td><td>32K</td><td>Less predictable directions</td></tr>
+<tr><td><strong>DeepSeek V4 Pro</strong></td><td>1600B</td><td>32K</td><td>Grounded dialogue and character fidelity</td></tr>
+<tr><td><strong>MiMo V2.6 Pro †</strong></td><td>1T</td><td>Not confirmed</td><td>Dialogue, humor, proactive adventures</td></tr></tbody></table>
+<p>† MiMo V2.6 Pro was <a href="https://www.reddit.com/r/SpicyChatAI/comments/1x7rghu/a_huge_new_model_just_dropped/">announced for I'm All In</a> in October. GLM 5.3 Flash was recorded in the November 18 announcement reviewed below for True Supporter; neither is in the written AI Models list at this check. Their SpicyChat context ceilings are unverified here. Do not substitute the upstream provider's API context window for the SpicyChat ceiling.</p>
+<h2 id="balanced-models">Which model should I start with?</h2>
+<p>These are practical first tests based on intended use, not a numerical ranking or a promise of quality. You do not need to pay for a larger model just to test a basic character.</p>
+<table><thead><tr><th>Your available tier</th><th>First comparison to try</th></tr></thead><tbody>
+<tr><td>Free</td><td>Default vs Zeta G4 — start with the general-purpose options.</td></tr>
+<tr><td>Get A Taste</td><td>Keep the free baseline; compare Magnum Diamond for richer scenes or Magnum 12B for world detail.</td></tr>
+<tr><td>True Supporter</td><td>Codex for plot, Shimizu for character development, or Qwen3 for slower emotional writing. Try GLM 5.3 Flash if shown and you prefer banter.</td></tr>
+<tr><td>I'm All In</td><td>Glam 4.6 as an advertised balanced baseline; compare Glam 5.1 or Arcturus for story flow and DeepSeek V4 Pro or Qwen Plus Character for fidelity. Try MiMo if you want more initiative.</td></tr>
+</tbody></table>
+<p>For gentle slow-burn stories compare Skyli Seed or Qwen3; for surprise and initiative compare Wildcard variants with their regular counterparts; for groups try Codex, SpicyXL, Glam 5.1 or MiMo if accessible. These are candidates to test, not verified winners. Avoid assuming a bigger model is faster, more obedient or better at every scene. A larger context can help continuity but does not guarantee recall or correct reasoning.</p>
+<h2 id="model-context">Model context vs subscription context</h2>
+<p>The usable ceiling is the lower of the model maximum and your subscription limit. According to the November 18 announcement already recorded in this guide, tier ceilings are 4K Free, 6K Get A Taste, 12K True Supporter and up to 32K I'm All In. The <a href="https://docs.spicychat.ai/advanced/tokens-and-context">written Tokens &amp; Context guide</a> still lists 4K and 8K for the middle tiers; confirm the live selector when possible. For example, a Free account choosing Default with a 32K model ceiling still has up to 4K. An I'm All In user selecting Stheno with an 8K ceiling gets at most 8K. Context includes definitions, instructions and other injected information, not just previous messages. Reply token caps are separate; the written guide lists 180 for Free/Get A Taste and 300 for True Supporter/I'm All In.</p>
+<h2 id="model-testing">How to compare two models fairly</h2>
+<p>Use the same bot revision, Persona, attachments, opening, generation settings and reply length. Open separate fresh chats and test the same prompts; reroll a few times to avoid judging a single lucky answer. For continuity, also play a longer natural scene. Record model name, date and your own observations. The community <a href="https://discord.com/channels/1108377954389594236/1489114190676361387/1489114190676361387">Model Alignment Chart discussion</a> illustrates how subjective these preferences are; its historical opinions are not current benchmark measurements.</p>
+<table><thead><tr><th>What to compare</th><th>A repeatable check</th></tr></thead><tbody>
+<tr><td>Character fidelity</td><td>Give a character a stated goal and a restriction; see if both survive a scene change.</td></tr>
+<tr><td>User agency</td><td>Refuse an offer or leave an action unfinished; check that the reply does not invent agreement.</td></tr>
+<tr><td>Initiative and pacing</td><td>Use an ordinary short reply and see whether new developments fit the story.</td></tr>
+<tr><td>Group scenes</td><td>Give two NPCs different knowledge and motives; check speaker identity and independent reactions.</td></tr>
+<tr><td>Continuity</td><td>Return to an earlier established location or fact after intervening messages.</td></tr>
+<tr><td>Repetition, formatting and speed</td><td>Compare several replies under the same settings; record repeated lines, structure and observed latency, not one anecdote.</td></tr>
+</tbody></table>
+<p>For creators, use the Default model as one accessibility test, then a model suited to your intended audience. Fix contradictions in your character before blaming the model. See <a href="/bots/test-your-bot/">Test Your Bot</a> for more checks.</p>
+<h2 id="temp">Temperature</h2>
+<p>this affects how predictable or adventurous the response is. lower can be more focused but sometimes repetitive; higher can be more varied but also less consistent. the official documentation lists <strong>0.7</strong> as the default, with a range of <strong>0–1.5</strong>.</p>
+<h2 id="topp">Top-P</h2>
+<p>Top-P is a <strong>probability-mass cutoff</strong>, not a percentage of the dictionary. the model sorts possible next tokens by their probability, then keeps the smallest group whose probabilities add up to roughly the selected threshold.</p>
+<p>so <strong>0.7</strong> doesn't mean exactly 70% of words are allowed. depending on the next token, that group could be tiny or fairly large. the current SpicyChat docs list 0.7 as the default and 0.01–1 as the range.</p>
+<h2 id="topk">Top-K</h2>
+<p>Top-K keeps at most <strong>K of the most likely next tokens</strong> at that step. for example, Top-K 20 means the model samples from at most 20 candidates for its next token. it doesn't restrict the entire chat to a vocabulary of 20 common words.</p>
+<p>SpicyChat's docs list <strong>90</strong> as the default and <strong>1–100</strong> as the range. the actual result also depends on Temperature, Top-P and the model, so i'd change one setting at a time.</p>
+<h2 id="length">Response Max Tokens</h2>
+<p>the docs list <strong>180 tokens</strong> as the default response cap and up to <strong>300</strong> on supported paid plans. increasing it doesn't force longer replies; if your bot keeps writing walls of text, check your Greeting and style instructions too.</p>
+<h2 id="presets">saving presets</h2>
+<p>SpicyChat's <a href="https://docs.spicychat.ai/advanced/generation-settings/generation-presets">Generation Presets</a> page describes up to <strong>200 saved presets</strong> for supported web subscribers. handy if you use one set for short casual chats and another for longer RPG replies.</p>
+<h2 id="problems">what i'd try first</h2>
+<table><thead><tr><th>Problem</th><th>First thing to check</th></tr></thead><tbody>
+<tr><td>same wording every reply</td><td>repetitive Greeting or recent replies; then a small Temperature test</td></tr>
+<tr><td>too random or dramatic</td><td>try slightly lower Temperature, with the same opening</td></tr>
+<tr><td>ignoring the character</td><td>contradictory Personality, Scenario or Persona instructions</td></tr>
+<tr><td>cutting off halfway</td><td>response token cap and message length</td></tr>
+<tr><td>very short replies</td><td>Greeting style and the available response cap</td></tr>
+</tbody></table>
+<p>i'd use the same test scene and change one setting at a time. one lucky or unlucky reply doesn't really tell you much.</p>
+<p>see <a href="/bots/repetitive-responses/">repetition fixes</a> and <a href="/bots/writing-style/">writing style</a> for the parts that aren't just model settings.</p>
+<p><small>checked against <a href="https://docs.spicychat.ai/advanced/generation-settings">Generation Settings</a> and <a href="https://docs.spicychat.ai/advanced/generation-settings/generation-presets">Presets</a> on November 16, 2026. the live controls and availability can change.</small></p>
+<h2 id="nov18-models">november 18: more context and easier model switching</h2>
+<p>the November 18 SpicyChat announcement says <strong>Get A Taste gets 6K context</strong> and <strong>True Supporter gets 12K</strong>. the older context chart in the docs hadn't been updated at the time of this check. each model may have a lower maximum, so don't assume every chat gets the full tier amount.</p>
+<p>on <strong>paid plans</strong>, the model picker now puts your most-used models just after your current one. handy if you switch between a couple of favorites a lot.</p>
+<p><strong>GLM 5.3 Flash</strong> is now listed for <strong>True Supporter</strong>. SpicyChat describes it as a lighter GLM option aimed at natural dialogue, playful banter and character-driven adventures without long replies. that's the team's release description, not an independent quality test. the <a href="https://docs.spicychat.ai/product-guides/premium-features/ai-models">AI Models</a> page itself warns the public list may lag, so the in-chat picker is still the best place to check availability.</p>
+<p><small>source: official Discord announcement, November 18, 2026, compared with <a href="https://docs.spicychat.ai/advanced/tokens-and-context">Tokens &amp; Context</a> and <a href="https://docs.spicychat.ai/product-guides/premium-features/ai-models">AI Models</a>.</small></p>
+<h2 id="josh-model-sampling-nov18">what Josh's sampling explanation gets right</h2>
+<p>the updated Explaining Tokens thread gives a handy starting picture: <strong>Temperature</strong> affects how strongly the model favors likely options, <strong>Top-P</strong> narrows candidates by combined probability, and <strong>Top-K</strong> limits how many candidates are considered. all of them influence the choice of the <em>next token</em> — not the bot's mood directly.</p>
+<p>lower values aren't automatically accurate, and higher values aren't automatically creative in a useful way. very low sampling can still make mistakes, while high sampling can be coherent. there's no single preset that works best across all bots and all models.</p>
+<p>you can see why a low Top-K might lead to repetitive phrasing, but it's not a guarantee. test with the same opening and a few different responses before deciding whether the setting helps.</p></article></div></main><script>window.GUIDE_ID="models-settings"</script><script src="/assets/catalog.js"></script><script src="/assets/content-bots-systems.js"></script><script src="/assets/guide-render.js"></script></body></html>

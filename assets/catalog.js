@@ -795,7 +795,7 @@ window.GUIDES=[
     "subsection": "Models & Settings",
     "status": "changes-often",
     "label": "Guide",
-    "desc": "Temperature, Top-P probability filtering, Top-K candidate limits, reply length and practical model tests.",
+    "desc": "Compare chat models by subscription tier, context and writing style; balanced starting points, generation settings and practical tests.",
     "pageUrl": "/bots/models-settings/",
     "sources": [
       {
@@ -805,10 +805,26 @@ window.GUIDES=[
       {
         "title": "Bot Creation guide 2.0",
         "url": "https://discord.com/channels/1108377954389594236/1257593693360357396/1257593693360357396"
+      },
+      {
+        "title": "Official AI Models list",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/ai-models"
+      },
+      {
+        "title": "Official Tokens & Context",
+        "url": "https://docs.spicychat.ai/advanced/tokens-and-context"
+      },
+      {
+        "title": "MiMo V2.6 Pro announcement",
+        "url": "https://www.reddit.com/r/SpicyChatAI/comments/1x7rghu/a_huge_new_model_just_dropped/"
+      },
+      {
+        "title": "Official Generation Settings",
+        "url": "https://docs.spicychat.ai/advanced/generation-settings"
       }
     ],
-    "lastReviewed": "2026-11-18",
-    "officialChecked": "2026-11-18",
+    "lastReviewed": "2026-12-01",
+    "officialChecked": "2026-12-01",
     "relatedIds": [
       "bot-repetition",
       "writing-style",
