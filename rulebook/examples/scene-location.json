@@ -1,0 +1,26 @@
+{
+  "schema": "rulebook/v1-draft",
+  "rulebook": {
+    "id": "scene-location",
+    "name": "Scene location",
+    "description": "Track the confirmed scene location.",
+    "meters": [
+      {
+        "id": "location",
+        "type": "text",
+        "label": "Location",
+        "tracks": "chat",
+        "visible": true,
+        "def": "Harbor",
+        "detectHint": "Track the actual current location, not a planned destination or a remembered place.",
+        "ai": {
+          "on": true
+        },
+        "tellModel": true,
+        "userEditable": true
+      }
+    ],
+    "combined_rules": [],
+    "meter_triggers": []
+  }
+}

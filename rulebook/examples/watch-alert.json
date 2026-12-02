@@ -1,0 +1,79 @@
+{
+  "schema": "rulebook/v1-draft",
+  "rulebook": {
+    "id": "watch-alert",
+    "name": "Watch alert",
+    "description": "Reveal a consequence when suspicion reaches a secret threshold.",
+    "meters": [
+      {
+        "id": "suspicion",
+        "type": "bar",
+        "label": "Suspicion",
+        "tracks": "chat",
+        "visible": true,
+        "min": 0,
+        "max": 100,
+        "def": 0,
+        "userEditable": true,
+        "bands": [
+          {
+            "label": "Low",
+            "to": 79,
+            "instr": "No special response is required."
+          },
+          {
+            "label": "High",
+            "to": 100,
+            "instr": "The watch is increasingly cautious."
+          }
+        ]
+      },
+      {
+        "id": "alert",
+        "type": "bar",
+        "label": "Alert",
+        "tracks": "chat",
+        "visible": true,
+        "min": 0,
+        "max": 1,
+        "def": 0,
+        "userEditable": true,
+        "bands": [
+          {
+            "label": "Low",
+            "to": 0,
+            "instr": "No special response is required."
+          },
+          {
+            "label": "High",
+            "to": 1,
+            "instr": "The watch reacts to the established alert without deciding player actions."
+          }
+        ]
+      }
+    ],
+    "combined_rules": [],
+    "meter_triggers": [
+      {
+        "m": "alert",
+        "triggers": [
+          {
+            "id": "secret-threshold",
+            "when": [
+              {
+                "m": "suspicion",
+                "op": ">=",
+                "v": 80
+              }
+            ],
+            "do": {
+              "set": 1
+            },
+            "fire": "once",
+            "revealed": false
+          }
+        ]
+      }
+    ]
+  }
+}

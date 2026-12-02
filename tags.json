@@ -9,7 +9,6 @@
     "LGBTQ+",
     "MalePOV",
     "FemalePOV",
-    "Specified POV",
     "AI Assistant",
     "Action",
     "Adventure",
@@ -93,24 +92,14 @@
     "Wholesome",
     "Yandere"
   ],
-  "count": 91,
+  "count": 90,
   "source": {
-    "type": "Combined creator-picker reference, not a complete November live capture",
-    "baseline": {
-      "appVersion": "4.7.2",
-      "captured": "2026-10-21",
-      "count": 90,
-      "type": "Expanded creator All tags picker"
-    },
-    "additional": {
-      "tags": [
-        "Specified POV"
-      ],
-      "type": "Creator-supplied SFW picker referenced in Tagging & Discovery LLM Guide v2",
-      "captured": "undated"
-    },
-    "reviewed": "2026-11-20",
-    "livePickerReverified": false
+    "type": "Creator-supplied expanded All tags picker",
+    "appVersion": "4.13.1",
+    "captured": "2026-12-01",
+    "reviewed": "2026-12-01",
+    "count": 90,
+    "livePickerReverified": true
   },
   "historicalOnlyTags": [
     "Step-Family"
@@ -121,5 +110,12 @@
     "Kemonomimi",
     "DeadDove"
   ],
-  "completenessNote": "90-label October 21 capture + one further observed SFW tag; newer full live picker remains unverified"
+  "completenessNote": "Complete expanded picker in the supplied capture; other account modes and future changes are not verified.",
+  "otherObservedTags": [
+    {
+      "tag": "Specified POV",
+      "source": "Earlier undated SFW picker reference",
+      "status": "Not present in December 1 capture; availability elsewhere unconfirmed"
+    }
+  ]
 }

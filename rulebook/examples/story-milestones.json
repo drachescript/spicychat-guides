@@ -1,0 +1,38 @@
+{
+  "schema": "rulebook/v1-draft",
+  "rulebook": {
+    "id": "story-milestones",
+    "name": "Story milestones",
+    "description": "Record confirmed story milestones.",
+    "meters": [
+      {
+        "id": "moments",
+        "type": "journal",
+        "label": "Story Moments",
+        "reads": "all",
+        "visible": "shown",
+        "tellModel": true,
+        "detectHint": "Only record newly confirmed completed events, not plans, rumors or recaps.",
+        "items": [
+          {
+            "id": "clue",
+            "label": "Clue discovered",
+            "hint": "A participant actually discovers a consequential new clue."
+          },
+          {
+            "id": "promise",
+            "label": "Promise fulfilled",
+            "hint": "An explicitly established significant promise is fulfilled."
+          },
+          {
+            "id": "resolution",
+            "label": "Conflict resolved",
+            "hint": "The relevant participants actually resolve an important dispute."
+          }
+        ]
+      }
+    ],
+    "combined_rules": [],
+    "meter_triggers": []
+  }
+}

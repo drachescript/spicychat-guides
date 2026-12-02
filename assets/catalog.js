@@ -36,7 +36,7 @@ window.GUIDES=[
         "url": "https://www.reddit.com/r/SpicyChatAI/comments/1y4lxi2/weekly_update_5_new_languages_easier_message/"
       }
     ],
-    "lastReviewed": "2026-11-26",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "persona-commands",
       "bot-anypov",
@@ -717,7 +717,7 @@ window.GUIDES=[
         "url": "https://github.com/drachescript/spicychat-guides/blob/main/llm/originals/Tagging%20%26%20Discovery%20LLM%20Guide%20v2.txt"
       }
     ],
-    "lastReviewed": "2026-11-20",
+    "lastReviewed": "2026-12-01",
     "relatedIds": [
       "bot-creation",
       "importing-characters",
@@ -873,7 +873,7 @@ window.GUIDES=[
       }
     ],
     "originalArchive": "/assets/originals/lorebook-basics.json",
-    "lastReviewed": "2026-11-29",
+    "lastReviewed": "2026-12-01",
     "officialChecked": "2026-11-18",
     "relatedIds": [
       "lorebook-advanced",
@@ -1288,7 +1288,7 @@ window.GUIDES=[
     "title": "Rulebook Examples and Templates",
     "section": "rulebook",
     "subsection": "Examples",
-    "desc": "editor recipes for trust, coins, dice, Journal, and November 18 Text Meter and secret trigger experiments.",
+    "desc": "Practical editor recipes and original downloadable JSON drafts checked against Rulebook AI Skill 1.8; native playtesting guidance.",
     "pageUrl": "/rulebook/templates/",
     "sourceType": "official",
     "sources": [
