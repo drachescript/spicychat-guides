@@ -1,0 +1,39 @@
+{
+  "schema": "rulebook/v1-draft",
+  "rulebook": {
+    "id": "knowledge-boundary",
+    "name": "Knowledge boundary",
+    "description": "Track one character's knowledge of one specific secret.",
+    "meters": [
+      {
+        "id": "knowledge",
+        "type": "select",
+        "label": "Knowledge of the hidden map",
+        "tracks": "chat",
+        "visible": true,
+        "def": "unaware",
+        "detectHint": "Track what the single main NPC personally knows about the hidden map. A guess, rumor or private player thought is not confirmation.",
+        "userEditable": true,
+        "items": [
+          {
+            "id": "unaware",
+            "label": "Unaware",
+            "instruction": "The NPC does not know the hidden map exists; do not infer it from player-only context."
+          },
+          {
+            "id": "suspects",
+            "label": "Suspects",
+            "instruction": "The NPC may investigate or ask, but treat suspicions as unconfirmed."
+          },
+          {
+            "id": "confirmed",
+            "label": "Confirmed",
+            "instruction": "The NPC can use only the map facts actually learned; do not invent extra knowledge or share it with absent NPCs."
+          }
+        ]
+      }
+    ],
+    "combined_rules": [],
+    "meter_triggers": []
+  }
+}

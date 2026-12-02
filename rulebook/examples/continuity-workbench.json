@@ -1,0 +1,93 @@
+{
+  "schema": "rulebook/v1-draft",
+  "rulebook": {
+    "id": "continuity-workbench",
+    "name": "Continuity workbench",
+    "description": "Keep present scene state separate from past events.",
+    "meters": [
+      {
+        "id": "location",
+        "type": "text",
+        "label": "Current location",
+        "tracks": "chat",
+        "visible": true,
+        "def": "Harbor",
+        "detectHint": "Track the confirmed current scene location; ignore destinations not reached, memories and speculation.",
+        "ai": {
+          "on": true
+        },
+        "tellModel": true,
+        "userEditable": true
+      },
+      {
+        "id": "dispute",
+        "type": "select",
+        "label": "Dispute status",
+        "tracks": "chat",
+        "visible": true,
+        "def": "none",
+        "detectHint": "Track the current dispute between the main participants. Do not infer agreement from silence or a proposed compromise.",
+        "userEditable": true,
+        "items": [
+          {
+            "id": "none",
+            "label": "No active dispute",
+            "instruction": "Do not invent an argument just to advance the scene."
+          },
+          {
+            "id": "open",
+            "label": "Unresolved",
+            "instruction": "Let NPCs express their own position; leave the player's response open."
+          },
+          {
+            "id": "resolved",
+            "label": "Resolved",
+            "instruction": "Respect the established resolution; do not reopen it without a new cause."
+          }
+        ]
+      },
+      {
+        "id": "events",
+        "type": "journal",
+        "label": "Story events",
+        "reads": "all",
+        "visible": "shown",
+        "tellModel": true,
+        "detectHint": "Record only newly confirmed completed events; exclude speculation, proposals, denials and recaps.",
+        "items": [
+          {
+            "id": "agreement",
+            "label": "Agreement reached",
+            "hint": "The participants explicitly establish a consequential mutual agreement, not merely an offer or an unaccepted apology."
+          },
+          {
+            "id": "discovery",
+            "label": "Evidence discovered",
+            "hint": "A participant actually obtains significant new evidence."
+          }
+        ]
+      }
+    ],
+    "combined_rules": [
+      {
+        "id": "recent-resolution",
+        "conds": [
+          {
+            "m": "dispute",
+            "op": "is",
+            "item": "resolved"
+          },
+          {
+            "m": "events",
+            "op": "lte",
+            "item": "agreement",
+            "v": 2,
+            "since": "turns"
+          }
+        ],
+        "instr": "Acknowledge the established agreement naturally if relevant, then offer a new situation without forcing a player choice."
+      }
+    ],
+    "meter_triggers": []
+  }
+}

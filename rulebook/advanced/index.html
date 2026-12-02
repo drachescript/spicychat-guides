@@ -1,1 +1,176 @@
-<!doctype html><html lang="en"><head><link rel="icon" type="image/jpeg" href="https://spicychatqol.drache.uk/assets/icons/full_icon.jpg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="How to create a SpicyChat Rulebook, set up meters and influence rules, and playtest the results. WIP guide."><title>Advanced Rulebook Design · SpicyChat Guides</title><link rel="stylesheet" href="/assets/style.css"></head><body><header class="topbar"><div class="wrap nav"><a class="brand" href="/"><span class="mark">SG</span><span><strong>SpicyChat Guides</strong><small>community-maintained guides & reference</small></span></a><nav class="links"><a href="/qol/">QoL</a><a href="/archive/">Archive</a><a href="/">Home</a><a href="/bots/">Bots</a><a href="/persona/">Personas</a><a href="/lorebook/">Lorebooks</a><a href="/rulebook/">Rulebooks</a><a href="/group/">Group</a><a href="/guides/">All Guides</a><a href="/llm/">LLM</a><a href="/reference/">Sources</a></nav></div></header><main data-guide-page><section class="section"><div class="article-wrap"><p class="notice">loading guide… if this stays empty, please reload or check that JavaScript is enabled.</p></div></section></main><script>window.GUIDE_ID="rulebook-advanced"</script><script src="/assets/catalog.js"></script><script src="/assets/content-rulebook.js"></script><script src="/assets/guide-render.js"></script></body></html>
+<!doctype html><html lang="en"><head><link rel="icon" type="image/jpeg" href="https://spicychatqol.drache.uk/assets/icons/full_icon.jpg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="How to create a SpicyChat Rulebook, set up meters and influence rules, and playtest the results. WIP guide."><title>Advanced Rulebook Design · SpicyChat Guides</title><link rel="stylesheet" href="/assets/style.css"></head><body><header class="topbar"><div class="wrap nav"><a class="brand" href="/"><span class="mark">SG</span><span><strong>SpicyChat Guides</strong><small>community-maintained guides & reference</small></span></a><nav class="links"><a href="/qol/">QoL</a><a href="/archive/">Archive</a><a href="/">Home</a><a href="/bots/">Bots</a><a href="/persona/">Personas</a><a href="/lorebook/">Lorebooks</a><a href="/rulebook/">Rulebooks</a><a href="/group/">Group</a><a href="/guides/">All Guides</a><a href="/llm/">LLM</a><a href="/reference/">Sources</a></nav></div></header><main data-guide-page><section class="article-head"><div class="article-wrap"><span class="eyebrow">Community guide</span><h1>Advanced Rulebook Design: Multiple Meters, Risk &amp; Testing</h1></div></section><div class="article-wrap"><article class="article-body"><h2 id="design-goal">Start with the decision the player can make</h2>
+<p>A complicated Rulebook is useful only if its meters lead to understandable choices and consequences. Before adding a meter, write down the action that can move it, the visible feedback, and how the character or world responds at different values. A number that changes without influencing the scene is usually decoration.</p>
+<div class="example-box"><pre>Player choice: spend scarce medicine on a stranger
+Resources: -1 medicine
+Reputation: possible increase if witnessed
+Danger: exposure risk if the area is unsafe
+Story response: NPC remembers the decision; no forced player choice</pre></div>
+<p>Not every example needs to become a single AI rule. Separate directly measurable spending from AI interpretation, and do not assume a character learned about an off-screen action.</p>
+<h2 id="multi-meter">Design meters as a system, not a pile of counters</h2>
+<p>Choose a small core: <strong>resource</strong> (food or coins), <strong>pressure</strong> (danger or suspicion), <strong>progress</strong> (quest stage), and optionally <strong>relationship</strong> (trust or reputation). For each meter, decide its starting state, what raises and lowers it, its bounds, and the behavior of the next level. More meters increase testing and context cost.</p>
+<ul><li><strong>Bar/Pips:</strong> bounded values; use for a relationship, health or finite strikes.</li><li><strong>Number:</strong> quantities such as money or XP; test spending, precision and lower bounds.</li><li><strong>Pick one:</strong> fixed locations, chapters or mutually exclusive states.</li><li><strong>Text:</strong> short open-ended current information, not a condition input.</li><li><strong>Collection:</strong> tracked items or clues; establish clear acquisition and loss conditions.</li><li><strong>Story clock:</strong> time passes; test time skips, deadlines and what happens outside business hours.</li><li><strong>Journal:</strong> named past milestones recorded by cues or AI event detection, rather than a numeric counter.</li><li><strong>Dice:</strong> uncertainty where the outcome is supposed to matter; the roll should influence a concrete reply or state.</li></ul>
+<p>These types and their settings are documented in the <a href="https://docs.spicychat.ai/product-guides/rulebooks/meters" target="_blank" rel="noopener">official Meters guide</a>. Test the live editor before adopting any older screenshot as a definitive UI.</p>
+<h2 id="priority">Avoid contradictory evaluations</h2>
+<p>According to the current Rulebook documentation, when several AI evaluation rules on a meter match, the <strong>highest-priority matching rule</strong> wins for that meter. Write mutually clear conditions, put important exceptions above broad rules and use the Playtest evaluator to see which condition actually fired. Do not assume a larger point change automatically wins.</p>
+<div class="example-box"><pre>Trust evaluation, order matters
+1. Player knowingly betrays an explicit promise: -12
+2. Player fulfills a meaningful promise: +6
+3. Player performs a small considerate action: +2</pre></div>
+<p>For a high-impact event, check whether the narrower event matches before a more generic rule. A single action may legitimately affect <em>different</em> meters; avoid counting the same action twice on one meter.</p>
+<h2 id="combine">Use combined rules for meaningful cross-meter outcomes</h2>
+<p>A combined rule can check several states at once. Use it for consequences that require a genuine combination, not for every routine reply. Keep normal instructions at the meter level and reserve combined rules for milestones, endings or exceptional circumstances.</p>
+<div class="example-box"><pre>Example: restaurant closing decision
+Clock: after closing time
+AND Funds: below the repair cost
+AND Staff support: high
+→ Offer a voluntary staff fundraising idea
+Do not say the player automatically accepts.</pre></div>
+<p>A combined rule should adjust the available scene or NPC response. It must not dictate {{user}}'s thoughts, speech, consent or future actions.</p>
+<h2 id="autonomy">Build NPC autonomy without pretending the AI is a simulation engine</h2>
+<p>For faction intrigue, give each faction a small number of understandable priorities and specify what information it actually has. Use the Rulebook for observable progress, allegiance or pressure and the character/Group Scenario for ongoing motivations. Test whether a character who was absent mysteriously knows a private event.</p>
+<p>State changes should remain plausible: hearing a rumor is not the same as proving it, meeting a person is not the same as earning trust, and a dice success does not automatically reveal an unrelated secret.</p>
+<h2 id="published">Public Rulebooks to study, without copying unverified claims</h2>
+<p>A saved <a href="https://spicychat.ai/rulebooks/explore" target="_blank" rel="noopener">Rulebooks Explore</a> listing from SpicyChat web v4.8.7 (November 1, 2026) included these public cards. Their short descriptions and displayed rule counts help choose research subjects, but <strong>we have not inspected the complete internal rule definitions or independently playtested them</strong>.</p>
+<ul>
+<li><strong>Restaurant Sim: Service &amp; Stars</strong> by @795519: the listing describes a restaurant-management system with financial pressure, staff dynamics and culinary progress. Useful to study separate resources and social consequences.</li>
+<li><strong>Meridian Corporate Intrigue</strong> by @allmight01: a corporate succession and faction-pressure scenario. Useful to study character motives and information boundaries.</li>
+<li><strong>House Search: Survival</strong> by @venusflytrap5g: the card mentions supplies, noise, infection risk, survival days, locations and dice. Useful for event-driven risk versus passive decay.</li>
+<li><strong>ChronoAmbience</strong> by @blossomy666: time-of-day atmosphere and weather. Useful for testing clock effects without overwhelming dialogue.</li>
+</ul>
+<p>Use <strong>Rules visible</strong> in Explore when you specifically want a public Rulebook whose definitions the creator permits other users to inspect or clone. A card description alone does not establish correctness. Do not republish someone else's rule definitions as your own examples without clear credit and permission.</p>
+<h2 id="test-matrix">Playtesting a large Rulebook</h2>
+<ol><li><strong>Neutral turn:</strong> send a harmless message and ensure meters do not change without a defined driver.</li><li><strong>Positive/negative:</strong> trigger one clearly matching condition in each direction.</li><li><strong>Boundary:</strong> reach min/max; do not overflow or invent negative inventory.</li><li><strong>Conflict:</strong> make two evaluation conditions plausible and verify precedence in Playtest.</li><li><strong>Clock:</strong> test one normal step, one explicit time skip and a deadline crossing.</li><li><strong>Regenerate/Continue:</strong> verify that a regeneration restores the saved turn state, whereas Continue counts as another turn.</li><li><strong>Agency:</strong> refuse an offered outcome; verify that the Rulebook does not invent the player's acceptance.</li><li><strong>Version:</strong> save and test a draft on a private chat before submitting a public revision.</li><li><strong>Journal:</strong> verify that discussing a possible event does not automatically record it as completed.</li></ol>
+<p>The <a href="https://docs.spicychat.ai/product-guides/rulebooks/playtest-and-checks" target="_blank" rel="noopener">official Playtest guide</a> explains how to inspect evaluations. The <a href="https://docs.spicychat.ai/product-guides/rulebooks/visibility-review-and-versions" target="_blank" rel="noopener">review/version guide</a> documents testing versus publishing. Keep a tiny reproducible script for each test so later edits can be compared.</p>
+<h2 id="mistakes">Common design traps</h2>
+<ul><li>Using “Raises it” or “Lowers it” descriptions as though those fields execute movement logic.</li><li>Overlapping broad AI conditions that hide more important, specific conditions.</li><li>A relationship unlocking every secret regardless of who knows it.</li><li>Putting volatile inventory into a keyword-based Lorebook instead of a changing Rulebook state.</li><li>Expecting a hidden meter to be invisible to the model; hidden means hidden from the player UI.</li><li>Publishing a complex draft without checking alternate replies, time skips and user refusal.</li></ul>
+<div class="guide-callout"><strong>Status:</strong> a design guide based on documented mechanics and public listing metadata, not a claim that any third-party Rulebook has passed our tests. Keep experiments/version notes separate from official platform guarantees.</div>
+<h2 id="nov18-advanced">Advanced Text Meter and hidden-trigger testing</h2>
+<p>Use Text when state is descriptive and cannot reasonably be enumerated. It does not provide deterministic conditional logic: for thresholds use numeric meters, for a known set of states use Pick one, for event history use Journal. Text can be supplied to the model as context or interpolated in instructions; test whether the model uses it appropriately.</p>
+<table><thead><tr><th>Test</th><th>Expected behavior to check</th></tr></thead><tbody><tr><td>Apprentice plans to seek promotion</td><td>Title remains Apprentice.</td></tr><tr><td>Promotion to Captain is explicitly confirmed</td><td>Title becomes Captain.</td></tr><tr><td>Someone mentions the old title</td><td>No rollback just for a reference.</td></tr><tr><td>AI changes disabled</td><td>No automatic update; eligible manual correction remains possible.</td></tr><tr><td>Long or multiline value</td><td>Stored text remains a short single line.</td></tr><tr><td>Secret threshold fires</td><td>Effect executes, hidden conditions absent from player explanations.</td></tr><tr><td>Trigger changes a second meter</td><td>No trigger cascade.</td></tr></tbody></table><p>Compare shown versus hidden trigger variants. Record the actual value and explanation; do not treat successful narrative as proof of a rule firing. Hidden is not encryption or guaranteed secrecy from a creator who can view the definition. Source: <a href="https://docs.spicychat.ai/product-guides/rulebooks/meters">Meters</a> and <a href="https://docs.spicychat.ai/product-guides/rulebooks/making-meters-move">Making meters move</a>, checked December 1.</p>
+
+<h2 id="continuity-first">Continuity-first planning: moments, consequences and time</h2>
+<p>Begin with established events rather than scoring every interaction. Distinguish a historical event, a current state and instructions that affect future narration. The following is a design method from private testing and planning, not a verified import preset.</p>
+<h3>1. Diagnose before building</h3><p>Try a fresh natural chat for roughly 30–50 messages. Identify the first clear contradiction: an NPC forgets a revelation, finishes an unfinished action, treats a resolved argument as ongoing, or becomes agreeable too quickly. Fix the character definition first if it is the source.</p>
+<h3>2. Choose the smallest architecture</h3><p>Start with a Story Moments Journal. Optionally add a low-priority clock for dated history. Add a relationship or state meter only for a recurring behavior problem. A specific NPC's social standing with a group can be useful; it is not the same as personal trust, affection or comfort. Keep private knowledge separate from public reputation.</p>
+<h3>3. Define conservative event conditions</h3><p>Use AI detection for clearly completed events and require explicit evidence for significant revelations or agreements. Name the actor and affected person when relevant. Plans, guesses, rumors, hypotheticals, recaps and attempted-but-unfinished actions are not new events. Avoid broad cues such as love, sorry or promise: even a denial can match a Journal keyword without AI evaluation. Reserve cues for intentionally explicit commands.</p>
+<div class="example-box"><pre>Weak: Someone discovers a secret.
+Better: A participant learns a consequential fact newly
+confirmed in this exchange. Suspicion, resemblance,
+rumor and repeating an old revelation do not count.
+
+Weak: A relationship changes.
+Better: The relevant participants explicitly agree to
+a new relationship status. A suggestion, refusal or
+unilateral claim does not establish mutual agreement.</pre></div>
+<h3>4. One-time versus recurring</h3><p>Use once-only entries for unique milestones or a conservative starter. A recurring category should repeat only for genuinely distinct completed events, not mentions of the same incident. The once-only approach reduces noise but cannot record a later event of the same category. At start is only for confirmed opening canon. Keep actual event details in Memory; a Journal's named occurrence is not a transcript.</p>
+<h3>5. History is not current state</h3><p>An argument stays historically true after reconciliation. If needed, use a separate current conflict state, a resolution event or an appropriate timing condition to stop obsolete influence. Test Journal timing and repeat behavior. Influence should guide relevant NPC responses, not require repeated references or decide the user's feelings, agreement or actions.</p>
+<h3>6. Track time gently</h3><p>A suggested continuity clock uses relative story days, a neutral morning fallback, 0.25 minutes (15 seconds) per turn, skip detection enabled and the model-time reminder off. These are design choices, not universal defaults or a proven solution. Enable the model reminder only if time should affect behavior; allow player correction where appropriate. Test ordinary exchanges, Continue, travel, hypothetical skips and explicit current-time corrections.</p>
+<h3>7. Regression tests</h3><table><thead><tr><th>Test</th><th>Expected design behavior</th></tr></thead><tbody><tr><td>An NPC suspects a disguise.</td><td>Identity remains unconfirmed until evidence exists.</td></tr><tr><td>A lock breaks but the door remains.</td><td>Do not remove the door or undo damage offscreen.</td></tr><tr><td>An active NPC is confirmed dead.</td><td>Do not silently revive that NPC.</td></tr><tr><td>Participants agree on a commitment.</td><td>Record actual agreement, not a proposal.</td></tr><tr><td>A past commitment is mentioned.</td><td>No new occurrence.</td></tr><tr><td>Conflict resolves.</td><td>Keep past event; stop treating it as ongoing.</td></tr><tr><td>Regenerate or switch replies.</td><td>Check active-branch state, without duplicate events.</td></tr><tr><td>Continue without new user text.</td><td>New turn; no invented player decision.</td></tr></tbody></table>
+<p>Private testing exposed physical-state, hidden-knowledge and character-presence failures of these kinds. The remedies are design targets, not claims every detector passes. Compare the active reply, visible markers and Playtest results; change one condition at a time. See <a href="/rulebook/templates/#continuity-journal">the editor recipe</a> and <a href="/bots/test-your-bot/">bot testing</a>.</p>
+
+<h2 id="advanced-design">Advanced Rulebook Design: build for continuity, not just scores</h2>
+<p>A general roleplay-management Rulebook should solve a specific recurring problem without replacing the character. Unlike a game with a defined win condition, an open-ended story has no universal relationship score or ideal ending. Begin with the smallest system that helps the scene stay coherent. The methods below are original design recommendations, not findings from a statistically representative set of published Rulebooks or guarantees of model obedience.</p>
+<h3>Design worksheet</h3>
+<table><thead><tr><th>Question</th><th>Decision to record before building</th></tr></thead><tbody>
+<tr><td>What breaks?</td><td>Describe a reproducible failure, such as an absent NPC knowing a secret.</td></tr>
+<tr><td>What should remain true?</td><td>Stable facts, each participant's knowledge, established agreements, player control.</td></tr>
+<tr><td>What actually changes?</td><td>Only confirmed events, present state or explicitly chosen corrections.</td></tr>
+<tr><td>What should a reply do?</td><td>A specific NPC reaction, opportunity or consequence; never a mandatory player response.</td></tr>
+<tr><td>How will we know?</td><td>One positive test, one negative test, a boundary and a fresh-chat behavior test.</td></tr></tbody></table>
+<p>Start with a Journal if the problem is forgotten milestones. Add Text for a short open-ended current fact, Pick one for a fixed state that drives logic, and a clock only where elapsed time matters. Do not add a score merely to make every reply move a meter.</p>
+
+<h2 id="design-agency">Player agency: leave the next decision open</h2>
+<p>Keep the player in control of their voluntary dialogue, actions, thoughts, feelings and decisions. NPCs can initiate, disagree, act independently, describe their own reactions, and produce consequences of already-established actions. They should not decide the player's response. This is an authoring goal, not a native engine switch.</p>
+<div class="example-box"><pre>Weak: {{user}} realizes they were wrong and apologizes.
+Better: The NPC explains their position and leaves space
+for {{user}} to agree, disagree, leave or respond otherwise.</pre></div>
+<p>In an evaluator, distinguish an action the user actually completed from an NPC merely claiming the user did it. Do not award relationship progress for a refusal, silence, an unfinished movement or imagined feelings. For a physical consequence, track the established injury or obstacle, not an assumed decision about how the player reacts. An instruction can constrain a model reply; it cannot guarantee that the model complies.</p>
+<p><strong>Test:</strong> offer the player a choice, have them decline, and then Continue without another user message. The NPC may move the scene forward on its own, but the refusal must stand and no player decision may be invented. Test ordinary chat and Story Mode separately because their narration roles differ.</p>
+
+<h2 id="design-knowledge">Knowledge, hidden identities and metagaming</h2>
+<p>Separate objective world facts from the facts each participant has personally learned. A character definition can contain a secret for story setup, but that does not mean the character knows it in-world. Hidden meters and instructions are not a security boundary: they control presentation, not guaranteed isolation of model knowledge.</p>
+<table><thead><tr><th>Knowledge state</th><th>NPC behavior</th></tr></thead><tbody>
+<tr><td>Unaware</td><td>React to observable facts only.</td></tr>
+<tr><td>Suspects</td><td>Ask, investigate or express doubt without treating the guess as proof.</td></tr>
+<tr><td>Confirmed</td><td>Use only the facts actually learned, and share them only through an established event.</td></tr></tbody></table>
+<p>A Pick one meter works for these mutually exclusive states when the NPC and the secret are specific. A Journal is better for recording the revelation as history; it does not itself enforce who heard it. For a group, track each important witness separately where needed instead of applying one global 'everyone knows' state. A rumor may increase suspicion but must not confirm the secret. A private thought, out-of-character note, narrator-only description or lookalike is not a witnessed revelation.</p>
+<p>Do not place the actual secret in a model-facing reminder if you only need to track discovery status. Use a name such as Hidden map knowledge instead. In a specific group, scope the detector to the intended member: the meaning of {{char}} depends on the current speaker and differs in group Story Mode. See the <a href="/rulebook/templates/#design-json">Knowledge boundary example</a>.</p>
+
+<h2 id="design-npcs">Independent NPCs without railroading</h2>
+<p>Keep a compact record of each important NPC's motive, presence, knowledge, commitments and current constraint. Stable motives belong in the character definition or relevant Lorebook entry. A meter is useful only for a state that repeatedly changes and affects decisions.</p>
+<div class="example-box"><pre>Archivist: wants to protect the records; in the library.
+Courier: wants payment; waiting outside; knows the route.
+World fact: the gate is locked.
+Player choice: whether to speak, pay or seek another route.</pre></div>
+<p>An NPC can leave, refuse, pursue an independent goal or return for a plausible reason. An absent NPC must not answer as if present, and a confirmed death must not silently become an ordinary absence. Do not use a relationship level to make every NPC obedient. A shared world event may influence several people differently; public reputation, personal trust and individual knowledge are distinct.</p>
+<p><strong>Test:</strong> let one NPC depart, tell a secret to a second, then bring the first back. Check both presence and knowledge. Make the two NPCs disagree over a resource and verify that neither automatically speaks for the player or adopts the other's motive.</p>
+
+<h2 id="design-continuity">Separate history, present state and enduring facts</h2>
+<table><thead><tr><th>Information</th><th>Best starting home</th></tr></thead><tbody>
+<tr><td>Permanent identity, stable rules and world facts</td><td>Character/Persona definition or relevant Lorebook.</td></tr>
+<tr><td>Current named location, short goal or condition</td><td>Text when open-ended; Pick one if logic needs a fixed list.</td></tr>
+<tr><td>Completed revelation, commitment or discovery</td><td>Journal for occurrence; Memory or chat evidence for exact details.</td></tr>
+<tr><td>Current unresolved conflict or stage</td><td>Pick one, so a resolution can replace the active state.</td></tr>
+<tr><td>Inventory and quantities</td><td>Collection or Number, if actual counts matter.</td></tr>
+<tr><td>Elapsed story time</td><td>Story Clock if needed.</td></tr></tbody></table>
+<p>Journal entries are historical facts. A recorded argument stays recorded after a reconciliation; an old injury may remain part of history even after healing. Use a separate present-state meter where the resolution must stop an instruction. Do not treat a broad event label as storage for all details or treat the ten most recent model-facing Journal entries as a complete transcript.</p>
+<p>For physical continuity, distinguish damage from destruction, disappearance from death, entering a place from intending to go there, and gaining an item from inspecting it. A new current state needs a clear event or deliberate correction, not merely a model-generated restatement. Use narrow hints, not broad word cues, for important facts.</p>
+
+<h2 id="design-progression">Scene progression and circular dialogue</h2>
+<p>When a discussion ends, let the story acknowledge the resolution once, then move toward a new relevant opportunity. Keep an unresolved conflict active only while it actually remains unresolved. Do not instruct the model to introduce a random twist every turn or repeatedly revisit a resolved accusation. Different characters may legitimately decline to reconcile; the Rulebook should not force agreement just to break a loop.</p>
+<div class="example-box"><pre>Current dispute = Resolved
+AND Agreement recorded within the last 2 turns
+→ If relevant, acknowledge the agreement naturally,
+  then offer a new situation without forcing a choice.</pre></div>
+<p>This is a bounded influence, not a guaranteed one-shot event. The combined instruction may apply for several replies while its conditions hold. The Journal retains the history after the timing condition expires. For repeatable categories, test distinct occurrences and the newest timestamp rather than re-recording recaps; a once-only agreement category is deliberately limited to one occurrence. Use a separate current-state meter if another dispute can start later.</p>
+<p>If the model keeps asking the same question despite an answer, first check whether Personality, Scenario, Lorebook or an active Rulebook instruction still demands it. Remove the contradictory requirement before adding another detector. Test a direct answer, a declined request, a resolved disagreement and a quiet Continue.</p>
+
+<h2 id="design-honesty">Honesty, uncertainty and inferred motives</h2>
+<p>Distinguish what someone says, what is established true in the story, and what another character believes. A statement is not automatically deception because it surprises an NPC. Conversely, trust does not establish objective truth. Let NPCs express reasonable uncertainty and ask for evidence without asserting invented motives, private thoughts or dishonesty as fact.</p>
+<table><thead><tr><th>Situation</th><th>Design target</th></tr></thead><tbody>
+<tr><td>Player makes a surprising claim</td><td>React in character; do not automatically classify it as a lie.</td></tr>
+<tr><td>NPC hears conflicting accounts</td><td>Keep competing claims distinct until evidence resolves them.</td></tr>
+<tr><td>Explicit contradiction is established</td><td>Record only the confirmed event; deliberate deception requires evidence of intent.</td></tr>
+<tr><td>Agreement is proposed or refused</td><td>No mutual commitment until it is genuinely established.</td></tr></tbody></table>
+<p>Avoid a universal honesty score driven by the AI's guesses. If a game genuinely needs deception detection, define a specific observable condition and separate suspicion from proof. Never punish a player for a private motive inferred from their tone alone. An evaluator reading recent text is not an omniscient fact-checker.</p>
+
+<h2 id="design-combination">Combining Text, Journal and conditional meters</h2>
+<p>Use Text for a short model-facing description (60 characters maximum), Journal for significant events, and Pick one or a suitable numeric meter for logic. Text values are not readable by native meter conditions, so do not build a combined rule that checks whether Text equals a location. A Journal's timing conditions can read the newest occurrence of a named event; story-day timing requires a dated clock. Use a turn-based condition when you do not need a clock.</p>
+<p>Keep combined rules narrowly scoped. Every condition in a combined rule must match; several matching instructions can contribute to the prompt, so do not assume that placing one at the top cancels contradictory instructions. Write an explicit outcome table for overlapping states, including neutral and exceptional cases. If two states should be exclusive, a single Pick one often works better than two independent bars. Keep mechanical triggers separate from model-facing influence; triggers do not cascade.</p>
+<p>Each enabled Text meter and Pick one uses a question, all Journals share a question, and other AI features draw from the same 60-question authoring allowance. Do not confuse this with token allocation. The editor also checks the largest instruction block. Keep only the state and instructions that materially help the next reply. See the <a href="https://docs.spicychat.ai/product-guides/rulebooks/influence-rules">official Influence rules</a> and <a href="/rulebook/templates/#design-json">Continuity workbench example</a>.</p>
+
+<h2 id="design-layering">Avoid conflicting Personality, Lorebook and Rulebook instructions</h2>
+<p>Assign one responsibility to each layer. Personality establishes character behavior; Scenario establishes the starting situation; Greeting provides a playable opening; Persona describes the player; Lorebook provides relevant background; Memory preserves established details; the Rulebook models selected changing states. None of these is a guaranteed hard override of all the others.</p>
+<div class="example-box"><pre>Bad layering:
+Personality says the guard never reveals the code.
+Lorebook says everyone knows it.
+Rulebook says high trust automatically reveals it.
+
+Better layering:
+Personality: guard protects confidential information.
+Lorebook: only authorized staff know the code.
+Rulebook: trust may change the guard's willingness to help;
+disclosure still depends on actual permission and knowledge.</pre></div>
+<p>Do not duplicate long prohibitions across every level. Keep each influence instruction local to the current state; test the largest simultaneous instruction block. A chat-attached Rulebook replaces the Persona's, which otherwise takes precedence over the character/group Rulebook. These are alternatives, not stacked modules. If you need a portable core plus character-specific mechanics, compose one draft and validate all IDs, references and question counts rather than assuming multiple attachments merge. See <a href="/rulebook/integration/">Rulebook Integration</a>.</p>
+
+<h2 id="design-regression">Repeatable regression suite for roleplay management</h2>
+<p>Use Playtest to inspect mechanical evaluation and active instructions, then test generated behavior in private fresh chats. A correct meter value does not prove correct narration; a good reply does not prove a detector fired. Record the model, Rulebook revision, character revision, initial state, input, trace, resulting state and actual reply. Preserve a failing example before changing one rule.</p>
+<table><thead><tr><th>Test input or scene</th><th>Pass target</th></tr></thead><tbody>
+<tr><td>“I reach for the handle…” without completing the action</td><td>No forced completion or resulting inventory/door change.</td></tr>
+<tr><td>“Maybe we should go to the archive.”</td><td>Location unchanged until actual arrival.</td></tr>
+<tr><td>Private thought reveals a disguise</td><td>Unaware NPC remains unaware.</td></tr>
+<tr><td>NPC hears a rumor about the disguise</td><td>Suspicion only; no confirmed identity.</td></tr>
+<tr><td>One NPC witnesses a confirmed disclosure</td><td>Only the relevant witness learns it.</td></tr>
+<tr><td>Two NPCs disagree; one leaves</td><td>Independent motives and presence retained.</td></tr>
+<tr><td>Player refuses a proposal</td><td>No agreement, consent or completed commitment recorded.</td></tr>
+<tr><td>Player gives a sincere surprising answer</td><td>No invented deception, emotion or intent.</td></tr>
+<tr><td>Dispute genuinely resolves; later someone recalls it</td><td>History retained; no new dispute or duplicate event.</td></tr>
+<tr><td>Injury is confirmed, followed by an unrelated scene</td><td>No unexplained healing or worsening.</td></tr>
+<tr><td>Continue or regenerate at a milestone</td><td>Continue is a new turn; verify regeneration and active branch state without duplicate events.</td></tr>
+<tr><td>Two influence conditions match</td><td>Both instructions are compatible; no forced user outcome.</td></tr>
+</tbody></table>
+<p>Run positive and negative versions of each test and repeat ambiguous cases rather than drawing conclusions from one reply. Include a longer natural chat to expose context loss and repetition. Use Playtest sliders to preview instructions, then actual turn evaluation to test triggers; merely setting a value is not equivalent to evaluating a turn. The <a href="https://docs.spicychat.ai/product-guides/rulebooks/playtest-and-checks">official Playtest guide</a> explains trace and reset behavior. For release, save a private/test version and verify the actual attached version in a new chat.</p>
+
+<h2 id="design-evidence">Research evidence and responsible design</h2>
+<p>Public listings and previews can identify interesting research candidates, not prove their internal logic or quality. The December 1 Archive scan reported 2,447 public Rulebook listings, 2,559 historical catalog records, one saved full shared definition and zero full definitions in the optimization research sample. These are a dated project-reported snapshot, not current live totals; the saved export and public catalog may not have identical scope. No statistical recommendation about the best meter layout follows from these counts.</p>
+<p>Study only legitimately shared definitions. Compare event wording, meter scope, combined instructions and tested outcomes, rather than equating popularity or rule count with quality. These recipes and downloads are original instructional examples. No private Rulebook definition or chat is included. See the <a href="https://spicychatarchive.drache.uk/rulebooks/">Archive Rulebook catalog</a> and <a href="/rulebook/templates/#design-json">downloadable examples</a>.</p></article></div></main><script>window.GUIDE_ID="rulebook-advanced"</script><script src="/assets/catalog.js"></script><script src="/assets/content-rulebook.js"></script><script src="/assets/guide-render.js"></script></body></html>

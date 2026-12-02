@@ -1288,7 +1288,7 @@ window.GUIDES=[
     "title": "Rulebook Examples and Templates",
     "section": "rulebook",
     "subsection": "Examples",
-    "desc": "Practical editor recipes and original downloadable JSON drafts checked against Rulebook AI Skill 1.8; native playtesting guidance.",
+    "desc": "Editor recipes and five original downloadable Skill 1.8 JSON drafts, including continuity and knowledge-boundary examples.",
     "pageUrl": "/rulebook/templates/",
     "sourceType": "official",
     "sources": [
@@ -1540,7 +1540,7 @@ window.GUIDES=[
     "subsection": "Advanced",
     "status": "needs-review",
     "label": "Guide",
-    "desc": "multi-meter design, hidden surprises, Text Meter test ideas, conflicts and useful checks.",
+    "desc": "Advanced Rulebook design for player agency, NPC knowledge, independent behavior, continuity, state and influence architecture, plus repeatable tests.",
     "pageUrl": "/rulebook/advanced/",
     "sourceType": "official",
     "sources": [
@@ -1566,6 +1566,14 @@ window.GUIDES=[
       {
         "title": "Official import/export and AI Skill",
         "url": "https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai"
+      },
+      {
+        "title": "Official influence rules",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/influence-rules"
+      },
+      {
+        "title": "Archive Rulebook catalog",
+        "url": "https://spicychatarchive.drache.uk/rulebooks/"
       }
     ],
     "originalLinksOnly": true,
