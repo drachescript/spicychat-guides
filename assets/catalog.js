@@ -7,7 +7,7 @@ window.GUIDES=[
     "subsection": "Basics",
     "status": "changes-often",
     "label": "Guide",
-    "desc": "how to write and use Personas, plus the November 19 Persona Lorebooks beta announcement.",
+    "desc": "Persona Highlights, writing, and Persona Lorebook integration: information placement, documented mechanics and open activation/budget tests.",
     "pageUrl": "/persona/basics/",
     "sources": [
       {
@@ -34,16 +34,53 @@ window.GUIDES=[
       {
         "title": "SpicyChat November 24 weekly update — Story Mode and editing",
         "url": "https://www.reddit.com/r/SpicyChatAI/comments/1y4lxi2/weekly_update_5_new_languages_easier_message/"
+      },
+      {
+        "title": "Official ordinary Lorebook guide",
+        "url": "https://docs.spicychat.ai/product-guides/lorebook",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory Manager",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory-manager",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Rulebook attachment",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Group Chat",
+        "url": "https://docs.spicychat.ai/product-guides/group-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official documentation index",
+        "url": "https://docs.spicychat.ai/llms.txt",
+        "sourceType": "official"
+      },
+      {
+        "title": "Archive research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-02",
     "relatedIds": [
       "persona-commands",
       "bot-anypov",
       "bot-creation",
-      "story-continuity"
+      "story-continuity",
+      "rulebook-integration",
+      "lorebook-context",
+      "memory-context"
     ],
-    "officialChecked": "2026-11-16"
+    "officialChecked": "2026-12-02"
   },
   {
     "id": "persona-commands",
@@ -619,10 +656,39 @@ window.GUIDES=[
         "title": "Official rebuilt Memory guide",
         "url": "https://docs.spicychat.ai/product-guides/premium-features/memory",
         "sourceType": "official"
+      },
+      {
+        "title": "Official Persona guide",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/user-personas",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official ordinary Lorebook guide",
+        "url": "https://docs.spicychat.ai/product-guides/lorebook",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Rulebook attachment",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Group Chat",
+        "url": "https://docs.spicychat.ai/product-guides/group-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official documentation index",
+        "url": "https://docs.spicychat.ai/llms.txt",
+        "sourceType": "official"
+      },
+      {
+        "title": "Archive research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-12-01",
-    "officialChecked": "2026-11-18",
+    "lastReviewed": "2026-12-02",
+    "officialChecked": "2026-12-02",
     "relatedIds": [
       "lorebook-context",
       "test-your-bot",
@@ -870,11 +936,45 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.6 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.6"
+      },
+      {
+        "title": "Official Persona guide",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/user-personas",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory Manager",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory-manager",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Rulebook attachment",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Group Chat",
+        "url": "https://docs.spicychat.ai/product-guides/group-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official documentation index",
+        "url": "https://docs.spicychat.ai/llms.txt",
+        "sourceType": "official"
+      },
+      {
+        "title": "Archive research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
     "originalArchive": "/assets/originals/lorebook-basics.json",
-    "lastReviewed": "2026-12-01",
-    "officialChecked": "2026-11-18",
+    "lastReviewed": "2026-12-02",
+    "officialChecked": "2026-12-02",
     "relatedIds": [
       "lorebook-advanced",
       "lorebook-troubleshoot",
@@ -950,16 +1050,50 @@ window.GUIDES=[
         "title": "Official Lorebook retrieval and context budget",
         "url": "https://docs.spicychat.ai/product-guides/lorebook",
         "sourceType": "official"
+      },
+      {
+        "title": "Official Persona guide",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/user-personas",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory Manager",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory-manager",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Rulebook attachment",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Group Chat",
+        "url": "https://docs.spicychat.ai/product-guides/group-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official documentation index",
+        "url": "https://docs.spicychat.ai/llms.txt",
+        "sourceType": "official"
+      },
+      {
+        "title": "Archive research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-02",
     "relatedIds": [
       "lorebook-troubleshoot",
       "memory-context",
       "lorebook-basics",
       "story-continuity"
     ],
-    "officialChecked": "2026-11-18"
+    "officialChecked": "2026-12-02"
   },
   {
     "id": "lorebook-rpg-systems",
@@ -1084,10 +1218,44 @@ window.GUIDES=[
       {
         "title": "SpicyChat November 24 weekly update — Story Mode and editing",
         "url": "https://www.reddit.com/r/SpicyChatAI/comments/1y4lxi2/weekly_update_5_new_languages_easier_message/"
+      },
+      {
+        "title": "Official Persona guide",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/user-personas",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official ordinary Lorebook guide",
+        "url": "https://docs.spicychat.ai/product-guides/lorebook",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory Manager",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory-manager",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Rulebook attachment",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official documentation index",
+        "url": "https://docs.spicychat.ai/llms.txt",
+        "sourceType": "official"
+      },
+      {
+        "title": "Archive research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-11-26",
-    "officialChecked": "2026-11-04",
+    "lastReviewed": "2026-12-02",
+    "officialChecked": "2026-12-02",
     "relatedIds": [
       "multi-character-bots",
       "lorebook-context",
@@ -1179,8 +1347,8 @@ window.GUIDES=[
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-01",
-    "officialChecked": "2026-12-01",
+    "lastReviewed": "2026-12-02",
+    "officialChecked": "2026-12-02",
     "relatedIds": [
       "rulebook-templates",
       "lorebook-rpg-systems",
@@ -1358,13 +1526,25 @@ window.GUIDES=[
       {
         "title": "Official movement rules",
         "url": "https://docs.spicychat.ai/product-guides/rulebooks/making-meters-move"
+      },
+      {
+        "title": "Archive Rulebook Continuity research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
+      },
+      {
+        "title": "Archive Rulebook Continuity report",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research.json"
+      },
+      {
+        "title": "Archive research methodology",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/rulebook-continuity-research.md"
       }
     ],
     "kind": "human",
     "label": "Guide",
     "status": "needs-review",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-02",
     "officialChecked": "2026-12-01",
     "relatedIds": [
       "rulebook-basics",
@@ -1540,7 +1720,7 @@ window.GUIDES=[
     "subsection": "Advanced",
     "status": "needs-review",
     "label": "Guide",
-    "desc": "Advanced Rulebook design for player agency, NPC knowledge, independent behavior, continuity, state and influence architecture, plus repeatable tests.",
+    "desc": "Continuity-first design, player agency, NPC knowledge, instruction architecture, Text Meters, activation gaps, efficiency and evidence-based testing.",
     "pageUrl": "/rulebook/advanced/",
     "sourceType": "official",
     "sources": [
@@ -1574,16 +1754,41 @@ window.GUIDES=[
       {
         "title": "Archive Rulebook catalog",
         "url": "https://spicychatarchive.drache.uk/rulebooks/"
+      },
+      {
+        "title": "Archive Rulebook Continuity research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
+      },
+      {
+        "title": "Archive Rulebook Continuity report",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research.json"
+      },
+      {
+        "title": "Archive research methodology",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/rulebook-continuity-research.md"
+      },
+      {
+        "title": "Official Rulebook attachment",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official limits",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/troubleshooting-faq-and-limits",
+        "sourceType": "official"
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-01",
-    "officialChecked": "2026-12-01",
+    "lastReviewed": "2026-12-02",
+    "officialChecked": "2026-12-02",
     "relatedIds": [
       "rulebook-basics",
       "rulebook-integration",
       "rulebook-templates",
-      "rpg-bots"
+      "rpg-bots",
+      "persona-basics",
+      "lorebook-context",
+      "memory-context"
     ]
   },
   {
@@ -1594,7 +1799,7 @@ window.GUIDES=[
     "subsection": "Integrations",
     "status": "reviewed",
     "label": "Guide",
-    "desc": "separate stable character facts, shared world lore, changing state and memory; understand Rulebook priority and Group Lorebooks.",
+    "desc": "Separate identity, Persona and chatbot Lorebooks, memory, current state and conditional instructions; one effective Rulebook and unverified context priorities.",
     "pageUrl": "/rulebook/integration/",
     "sourceType": "official",
     "sources": [
@@ -1636,11 +1841,40 @@ window.GUIDES=[
       {
         "title": "Official import/export and AI Skill",
         "url": "https://docs.spicychat.ai/product-guides/rulebooks/import-export-and-ai"
+      },
+      {
+        "title": "Official Persona guide",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/user-personas",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Memory Manager",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/memory-manager",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official Group Chat",
+        "url": "https://docs.spicychat.ai/product-guides/group-chat",
+        "sourceType": "official"
+      },
+      {
+        "title": "Official documentation index",
+        "url": "https://docs.spicychat.ai/llms.txt",
+        "sourceType": "official"
+      },
+      {
+        "title": "Archive research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-01",
-    "officialChecked": "2026-12-01",
+    "lastReviewed": "2026-12-02",
+    "officialChecked": "2026-12-02",
     "relatedIds": [
       "rulebook-advanced",
       "lorebook-sharing",
@@ -2057,7 +2291,7 @@ window.GUIDES=[
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-02",
     "relatedIds": [
       "archive-creation-research",
       "archive-for-dummies",
@@ -2099,6 +2333,18 @@ window.GUIDES=[
       {
         "title": "QoL v0.3.8",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.8"
+      },
+      {
+        "title": "Archive Rulebook Continuity research plan",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
+      },
+      {
+        "title": "Archive Rulebook Continuity report",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research.json"
+      },
+      {
+        "title": "Archive research methodology",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/rulebook-continuity-research.md"
       }
     ]
   },
