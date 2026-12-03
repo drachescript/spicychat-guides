@@ -82,7 +82,8 @@ window.GUIDES=[
       "story-continuity",
       "rulebook-integration",
       "lorebook-context",
-      "memory-context"
+      "memory-context",
+      "lorebook-troubleshoot"
     ],
     "officialChecked": "2026-12-02"
   },
@@ -893,12 +894,15 @@ window.GUIDES=[
         "url": "https://docs.spicychat.ai/advanced/generation-settings"
       }
     ],
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-03",
     "officialChecked": "2026-12-01",
     "relatedIds": [
       "bot-repetition",
       "writing-style",
-      "test-your-bot"
+      "test-your-bot",
+      "persona-basics",
+      "lorebook-context",
+      "lorebook-troubleshoot"
     ]
   },
   {
@@ -983,7 +987,8 @@ window.GUIDES=[
       "lorebook-advanced",
       "lorebook-troubleshoot",
       "lorebook-context",
-      "lorebook-sharing"
+      "lorebook-sharing",
+      "persona-basics"
     ]
   },
   {
@@ -1095,7 +1100,8 @@ window.GUIDES=[
       "lorebook-troubleshoot",
       "memory-context",
       "lorebook-basics",
-      "story-continuity"
+      "story-continuity",
+      "persona-basics"
     ],
     "officialChecked": "2026-12-02"
   },
@@ -1590,9 +1596,10 @@ window.GUIDES=[
     "relatedIds": [
       "lorebook-basics",
       "lorebook-advanced",
-      "lorebook-context"
+      "lorebook-context",
+      "persona-basics"
     ],
-    "lastReviewed": "2026-11-26"
+    "lastReviewed": "2026-12-03"
   },
   {
     "id": "hunter-multi-character-llm-guide-v3",
@@ -1923,13 +1930,16 @@ window.GUIDES=[
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-11-04",
+    "lastReviewed": "2026-12-03",
     "officialChecked": "2026-11-04",
     "relatedIds": [
       "lorebook-basics",
       "lorebook-advanced",
       "group-chats",
-      "rulebook-integration"
+      "rulebook-integration",
+      "persona-basics",
+      "lorebook-context",
+      "lorebook-troubleshoot"
     ]
   },
   {
