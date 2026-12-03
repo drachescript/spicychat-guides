@@ -58,7 +58,7 @@ root.innerHTML=
 '<button class="guide-tab" role="tab" id="guide-tab-original" aria-controls="guide-panel-original" aria-selected="false" type="button" data-view="original">Original</button>'+
 '</div></div>'+
 '<section id="guide-panel-clean" role="tabpanel" aria-labelledby="guide-tab-clean">'+
-'<div class="article-wrap article-layout"><aside class="article-toc"><strong>on this page</strong><div data-toc></div></aside><article class="article-body">'+
+'<div class="article-wrap article-layout"><aside class="article-toc" aria-label="On this page"><strong>on this page</strong><div data-toc role="region" aria-label="Guide sections" tabindex="0"></div></aside><article class="article-body">'+
 provenanceHtml+checklistHtml+content.body+relatedHtml+
 '<div class="source-box"><strong>Sources and links</strong><p>you can check the original posts or docs under the Original tab.</p><div class="source-list">'+sourceLinks+'</div></div>'+
 '</article></div></section>'+

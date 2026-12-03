@@ -138,3 +138,12 @@
 .recovery-question summary{cursor:pointer;font-weight:650}
 .recovery-question p{margin:11px 0 0}
 @media(max-width:650px){.recovery-paths{grid-template-columns:1fr}}
+
+/* Keep long guide navigation inside the viewport while the article scrolls. */
+.article-toc{display:flex;flex-direction:column;max-height:calc(100vh - 108px);max-height:calc(100dvh - 108px);min-width:0}
+.article-toc>strong{flex:none;margin-bottom:4px}
+.article-toc>[data-toc]{min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:var(--faint) transparent;scrollbar-gutter:stable;padding-right:8px;-webkit-overflow-scrolling:touch}
+.article-toc>[data-toc]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.article-toc a{overflow-wrap:anywhere}
+.article-toc a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:3px}
+@media(max-width:760px){.article-toc{max-height:min(55vh,420px);max-height:min(55dvh,420px)}.article-toc>[data-toc]{overscroll-behavior-y:auto}}
