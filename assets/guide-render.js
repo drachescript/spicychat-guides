@@ -13,6 +13,22 @@ if(!root||!meta||!content){
 }
 document.title=meta.title+" · SpicyChat Guides";
 const nav=document.querySelector(".topbar nav.links");
+
+const projectHome="https://spicychat.drache.uk/";
+if(nav){
+ const guidesHome=nav.querySelector('a[href="/"]');
+ if(guidesHome&&guidesHome.textContent.trim()==="Home")guidesHome.textContent="Guides Home";
+ if(!nav.querySelector('a[href="'+projectHome+'"]')){
+  const link=document.createElement("a");link.href=projectHome;link.textContent="Go to home";link.className="project-home-link";link.title="DragonScript SpicyChat project homepage";nav.appendChild(link);
+ }
+}
+if(!document.querySelector(".project-footer")){
+ const footer=document.createElement("footer");footer.className="project-footer";
+ const wrap=document.createElement("div");wrap.className="wrap";
+ const link=document.createElement("a");link.href=projectHome;link.textContent="See all projects";
+ wrap.appendChild(link);footer.appendChild(wrap);document.body.appendChild(footer);
+}
+
 if(nav){
  for(const [label,url] of [["Find Help","/troubleshooting/"],["Start Here","/start/"]]){
   if(!nav.querySelector('a[href="'+url+'"]')){const a=document.createElement("a");a.href=url;a.textContent=label;nav.insertBefore(a,nav.firstChild);}
