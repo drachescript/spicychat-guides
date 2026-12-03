@@ -7,7 +7,7 @@ window.GUIDES=[
     "subsection": "Basics",
     "status": "changes-often",
     "label": "Guide",
-    "desc": "Persona Highlights, writing, and Persona Lorebook integration: information placement, documented mechanics and open activation/budget tests.",
+    "desc": "Persona Highlights and Persona Lorebooks: support-confirmed matching, provisional shared budget, creation-order priority, information placement and remaining tests.",
     "pageUrl": "/persona/basics/",
     "sources": [
       {
@@ -691,7 +691,7 @@ window.GUIDES=[
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-12-02",
+    "lastReviewed": "2026-12-03",
     "officialChecked": "2026-12-02",
     "relatedIds": [
       "lorebook-context",
@@ -977,7 +977,7 @@ window.GUIDES=[
       }
     ],
     "originalArchive": "/assets/originals/lorebook-basics.json",
-    "lastReviewed": "2026-12-02",
+    "lastReviewed": "2026-12-03",
     "officialChecked": "2026-12-02",
     "relatedIds": [
       "lorebook-advanced",
@@ -1016,7 +1016,7 @@ window.GUIDES=[
       }
     ],
     "originalArchive": "/assets/originals/lorebook-advanced.json",
-    "lastReviewed": "2026-11-26",
+    "lastReviewed": "2026-12-03",
     "relatedIds": [
       "lorebook-basics",
       "lorebook-troubleshoot",
@@ -1090,7 +1090,7 @@ window.GUIDES=[
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-12-02",
+    "lastReviewed": "2026-12-03",
     "relatedIds": [
       "lorebook-troubleshoot",
       "memory-context",
@@ -1881,7 +1881,7 @@ window.GUIDES=[
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-02",
+    "lastReviewed": "2026-12-03",
     "officialChecked": "2026-12-02",
     "relatedIds": [
       "rulebook-advanced",
