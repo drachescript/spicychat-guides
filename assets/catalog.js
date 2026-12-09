@@ -83,8 +83,7 @@ window.GUIDES=[
       "rulebook-integration",
       "lorebook-context",
       "memory-context",
-      "lorebook-troubleshoot",
-      "archive-conversation-evidence"
+      "lorebook-troubleshoot"
     ],
     "officialChecked": "2026-12-08"
   },
@@ -699,8 +698,7 @@ window.GUIDES=[
       "lorebook-context",
       "test-your-bot",
       "rulebook-integration",
-      "story-continuity",
-      "archive-conversation-evidence"
+      "story-continuity"
     ]
   },
   {
@@ -904,8 +902,7 @@ window.GUIDES=[
       "test-your-bot",
       "persona-basics",
       "lorebook-context",
-      "lorebook-troubleshoot",
-      "archive-conversation-evidence"
+      "lorebook-troubleshoot"
     ]
   },
   {
@@ -1028,8 +1025,7 @@ window.GUIDES=[
     "relatedIds": [
       "lorebook-basics",
       "lorebook-troubleshoot",
-      "lorebook-context",
-      "archive-conversation-evidence"
+      "lorebook-context"
     ],
     "officialChecked": "2026-12-08"
   },
@@ -1808,8 +1804,7 @@ window.GUIDES=[
       "rpg-bots",
       "persona-basics",
       "lorebook-context",
-      "memory-context",
-      "archive-conversation-evidence"
+      "memory-context"
     ]
   },
   {
@@ -1901,8 +1896,7 @@ window.GUIDES=[
       "lorebook-sharing",
       "group-chats",
       "memory-context",
-      "story-continuity",
-      "archive-conversation-evidence"
+      "story-continuity"
     ]
   },
   {
@@ -1946,8 +1940,7 @@ window.GUIDES=[
       "rulebook-integration",
       "persona-basics",
       "lorebook-context",
-      "lorebook-troubleshoot",
-      "archive-conversation-evidence"
+      "lorebook-troubleshoot"
     ]
   },
   {
@@ -2048,8 +2041,7 @@ window.GUIDES=[
       "bot-fields",
       "rulebook-integration",
       "lorebook-context",
-      "bot-example-dialogue",
-      "archive-conversation-evidence"
+      "bot-example-dialogue"
     ]
   },
   {
@@ -2107,8 +2099,7 @@ window.GUIDES=[
       "lorebook-basics",
       "rulebook-integration",
       "chat-appearance",
-      "archive-guide",
-      "archive-conversation-evidence"
+      "archive-guide"
     ],
     "sources": [
       {
@@ -2347,8 +2338,7 @@ window.GUIDES=[
       "importing-characters",
       "lorebook-basics",
       "rulebook-basics",
-      "story-continuity",
-      "archive-conversation-evidence"
+      "story-continuity"
     ],
     "sources": [
       {
@@ -2449,8 +2439,7 @@ window.GUIDES=[
       "importing-characters",
       "dragonscript-qol",
       "lorebook-basics",
-      "rulebook-basics",
-      "archive-conversation-evidence"
+      "rulebook-basics"
     ],
     "sources": [
       {
@@ -2768,8 +2757,7 @@ window.GUIDES=[
       "dragonscript-qol",
       "archive-for-dummies",
       "models-settings",
-      "memory-context",
-      "archive-conversation-evidence"
+      "memory-context"
     ],
     "sources": [
       {
@@ -2791,41 +2779,6 @@ window.GUIDES=[
       {
         "title": "Your Stats v0.3.12 interface",
         "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.12/your-stats.html"
-      }
-    ]
-  },
-  {
-    "id": "archive-conversation-evidence",
-    "title": "Conversation History, Message Counts & Export Evidence",
-    "desc": "Understand native counters, retained messages, alternatives, generation-model provenance and historical attachment evidence.",
-    "kind": "human",
-    "section": "archive",
-    "subsection": "Export & Recovery Evidence",
-    "status": "changes-often",
-    "label": "Archive guide",
-    "pageUrl": "/archive/conversation-evidence/",
-    "sourceType": "community",
-    "originalLinksOnly": true,
-    "lastReviewed": "2026-12-08",
-    "relatedIds": [
-      "archive-for-dummies",
-      "qol-your-stats",
-      "dragonscript-qol",
-      "models-settings",
-      "rulebook-integration"
-    ],
-    "sources": [
-      {
-        "title": "Official Rulebook chat and branch behavior",
-        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat"
-      },
-      {
-        "title": "Official Story Clock and meters",
-        "url": "https://docs.spicychat.ai/product-guides/rulebooks/meters"
-      },
-      {
-        "title": "Official AI Models",
-        "url": "https://docs.spicychat.ai/product-guides/premium-features/ai-models"
       }
     ]
   }
