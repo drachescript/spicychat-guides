@@ -74,7 +74,7 @@ window.GUIDES=[
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.12"
       }
     ],
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-08",
     "relatedIds": [
       "persona-commands",
       "bot-anypov",
@@ -83,9 +83,10 @@ window.GUIDES=[
       "rulebook-integration",
       "lorebook-context",
       "memory-context",
-      "lorebook-troubleshoot"
+      "lorebook-troubleshoot",
+      "archive-conversation-evidence"
     ],
-    "officialChecked": "2026-12-02"
+    "officialChecked": "2026-12-08"
   },
   {
     "id": "persona-commands",
@@ -692,13 +693,14 @@ window.GUIDES=[
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
       }
     ],
-    "lastReviewed": "2026-12-03",
-    "officialChecked": "2026-12-02",
+    "lastReviewed": "2026-12-08",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "lorebook-context",
       "test-your-bot",
       "rulebook-integration",
-      "story-continuity"
+      "story-continuity",
+      "archive-conversation-evidence"
     ]
   },
   {
@@ -894,15 +896,16 @@ window.GUIDES=[
         "url": "https://docs.spicychat.ai/advanced/generation-settings"
       }
     ],
-    "lastReviewed": "2026-12-03",
-    "officialChecked": "2026-12-01",
+    "lastReviewed": "2026-12-08",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "bot-repetition",
       "writing-style",
       "test-your-bot",
       "persona-basics",
       "lorebook-context",
-      "lorebook-troubleshoot"
+      "lorebook-troubleshoot",
+      "archive-conversation-evidence"
     ]
   },
   {
@@ -982,7 +985,7 @@ window.GUIDES=[
     ],
     "originalArchive": "/assets/originals/lorebook-basics.json",
     "lastReviewed": "2026-12-03",
-    "officialChecked": "2026-12-02",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "lorebook-advanced",
       "lorebook-troubleshoot",
@@ -1021,12 +1024,14 @@ window.GUIDES=[
       }
     ],
     "originalArchive": "/assets/originals/lorebook-advanced.json",
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-08",
     "relatedIds": [
       "lorebook-basics",
       "lorebook-troubleshoot",
-      "lorebook-context"
-    ]
+      "lorebook-context",
+      "archive-conversation-evidence"
+    ],
+    "officialChecked": "2026-12-08"
   },
   {
     "id": "lorebook-context",
@@ -1103,7 +1108,7 @@ window.GUIDES=[
       "story-continuity",
       "persona-basics"
     ],
-    "officialChecked": "2026-12-02"
+    "officialChecked": "2026-12-08"
   },
   {
     "id": "lorebook-rpg-systems",
@@ -1362,7 +1367,7 @@ window.GUIDES=[
     ],
     "originalLinksOnly": true,
     "lastReviewed": "2026-12-02",
-    "officialChecked": "2026-12-02",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "rulebook-templates",
       "lorebook-rpg-systems",
@@ -1559,7 +1564,7 @@ window.GUIDES=[
     "status": "needs-review",
     "originalLinksOnly": true,
     "lastReviewed": "2026-12-02",
-    "officialChecked": "2026-12-01",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "rulebook-basics",
       "rpg-bots"
@@ -1794,8 +1799,8 @@ window.GUIDES=[
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
-    "officialChecked": "2026-12-02",
+    "lastReviewed": "2026-12-08",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "rulebook-basics",
       "rulebook-integration",
@@ -1803,7 +1808,8 @@ window.GUIDES=[
       "rpg-bots",
       "persona-basics",
       "lorebook-context",
-      "memory-context"
+      "memory-context",
+      "archive-conversation-evidence"
     ]
   },
   {
@@ -1888,14 +1894,15 @@ window.GUIDES=[
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
-    "officialChecked": "2026-12-02",
+    "lastReviewed": "2026-12-08",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "rulebook-advanced",
       "lorebook-sharing",
       "group-chats",
       "memory-context",
-      "story-continuity"
+      "story-continuity",
+      "archive-conversation-evidence"
     ]
   },
   {
@@ -1930,8 +1937,8 @@ window.GUIDES=[
       }
     ],
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
-    "officialChecked": "2026-11-04",
+    "lastReviewed": "2026-12-08",
+    "officialChecked": "2026-12-08",
     "relatedIds": [
       "lorebook-basics",
       "lorebook-advanced",
@@ -1939,7 +1946,8 @@ window.GUIDES=[
       "rulebook-integration",
       "persona-basics",
       "lorebook-context",
-      "lorebook-troubleshoot"
+      "lorebook-troubleshoot",
+      "archive-conversation-evidence"
     ]
   },
   {
@@ -2027,16 +2035,21 @@ window.GUIDES=[
         "title": "Official Lorebook",
         "url": "https://docs.spicychat.ai/product-guides/lorebook",
         "sourceType": "official"
+      },
+      {
+        "title": "Official Rulebook chat and branch behavior",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat"
       }
     ],
-    "lastReviewed": "2026-11-25",
+    "lastReviewed": "2026-12-08",
     "officialChecked": "2026-11-18",
     "relatedIds": [
       "memory-context",
       "bot-fields",
       "rulebook-integration",
       "lorebook-context",
-      "bot-example-dialogue"
+      "bot-example-dialogue",
+      "archive-conversation-evidence"
     ]
   },
   {
@@ -2083,7 +2096,7 @@ window.GUIDES=[
     "pageUrl": "/qol/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-08",
     "relatedIds": [
       "qol-your-stats",
       "sct-start",
@@ -2094,7 +2107,8 @@ window.GUIDES=[
       "lorebook-basics",
       "rulebook-integration",
       "chat-appearance",
-      "archive-guide"
+      "archive-guide",
+      "archive-conversation-evidence"
     ],
     "sources": [
       {
@@ -2325,7 +2339,7 @@ window.GUIDES=[
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-08",
     "relatedIds": [
       "archive-creation-research",
       "archive-for-dummies",
@@ -2333,7 +2347,8 @@ window.GUIDES=[
       "importing-characters",
       "lorebook-basics",
       "rulebook-basics",
-      "story-continuity"
+      "story-continuity",
+      "archive-conversation-evidence"
     ],
     "sources": [
       {
@@ -2428,13 +2443,14 @@ window.GUIDES=[
     "pageUrl": "/archive/for-dummies/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-08",
     "relatedIds": [
       "archive-guide",
       "importing-characters",
       "dragonscript-qol",
       "lorebook-basics",
-      "rulebook-basics"
+      "rulebook-basics",
+      "archive-conversation-evidence"
     ],
     "sources": [
       {
@@ -2747,12 +2763,13 @@ window.GUIDES=[
     "pageUrl": "/qol/your-stats/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-08",
     "relatedIds": [
       "dragonscript-qol",
       "archive-for-dummies",
       "models-settings",
-      "memory-context"
+      "memory-context",
+      "archive-conversation-evidence"
     ],
     "sources": [
       {
@@ -2774,6 +2791,41 @@ window.GUIDES=[
       {
         "title": "Your Stats v0.3.12 interface",
         "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.12/your-stats.html"
+      }
+    ]
+  },
+  {
+    "id": "archive-conversation-evidence",
+    "title": "Conversation History, Message Counts & Export Evidence",
+    "desc": "Understand native counters, retained messages, alternatives, generation-model provenance and historical attachment evidence.",
+    "kind": "human",
+    "section": "archive",
+    "subsection": "Export & Recovery Evidence",
+    "status": "changes-often",
+    "label": "Archive guide",
+    "pageUrl": "/archive/conversation-evidence/",
+    "sourceType": "community",
+    "originalLinksOnly": true,
+    "lastReviewed": "2026-12-08",
+    "relatedIds": [
+      "archive-for-dummies",
+      "qol-your-stats",
+      "dragonscript-qol",
+      "models-settings",
+      "rulebook-integration"
+    ],
+    "sources": [
+      {
+        "title": "Official Rulebook chat and branch behavior",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat"
+      },
+      {
+        "title": "Official Story Clock and meters",
+        "url": "https://docs.spicychat.ai/product-guides/rulebooks/meters"
+      },
+      {
+        "title": "Official AI Models",
+        "url": "https://docs.spicychat.ai/product-guides/premium-features/ai-models"
       }
     ]
   }
