@@ -342,22 +342,12 @@ window.GUIDES=[
         "title": "Official Greeting guidance",
         "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
         "sourceType": "official"
-      },
-      {
-        "title": "Official support — creating a character",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260665-creating-a-character",
-        "sourceType": "official"
-      },
-      {
-        "title": "Official support — speaking for the user",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260639-why-is-the-chatbot-speaking-for-me-",
-        "sourceType": "official"
       }
     ],
     "kind": "human",
     "label": "Guide",
     "status": "reviewed",
-    "lastReviewed": "2026-12-10",
+    "lastReviewed": "2026-11-25",
     "relatedIds": [
       "bot-fields",
       "stop-speaking-for-user",
@@ -396,14 +386,9 @@ window.GUIDES=[
         "title": "Official Scenario and dialogue format",
         "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings",
         "sourceType": "official"
-      },
-      {
-        "title": "Official support — speaking for the user",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260639-why-is-the-chatbot-speaking-for-me-",
-        "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-12-10",
+    "lastReviewed": "2026-11-25",
     "relatedIds": [
       "bot-greetings",
       "bot-anypov",
@@ -711,14 +696,9 @@ window.GUIDES=[
       {
         "title": "Archive research plan",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
-      },
-      {
-        "title": "Official support — forgetting and context",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260636-why-characters-forget-things-tokens-and-context-",
-        "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-12-10",
+    "lastReviewed": "2026-12-08",
     "officialChecked": "2026-12-10",
     "relatedIds": [
       "lorebook-context",
@@ -918,19 +898,9 @@ window.GUIDES=[
       {
         "title": "Official Generation Settings",
         "url": "https://docs.spicychat.ai/advanced/generation-settings"
-      },
-      {
-        "title": "Official support — changing models",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260644-changing-the-ai-model",
-        "sourceType": "official"
-      },
-      {
-        "title": "Official support — short replies",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260640-i-m-getting-short-replies-from-the-chatbot",
-        "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-12-10",
+    "lastReviewed": "2026-12-08",
     "officialChecked": "2026-12-10",
     "relatedIds": [
       "bot-repetition",
@@ -2084,19 +2054,9 @@ window.GUIDES=[
       {
         "title": "Official Rulebook chat and branch behavior",
         "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat"
-      },
-      {
-        "title": "Official support — cloning",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260623-cloning-a-conversation",
-        "sourceType": "official"
-      },
-      {
-        "title": "Official support — keeping the story in a fresh chat",
-        "url": "https://support.spicychat.ai/support/solutions/articles/153000260648-starting-a-fresh-chat-but-keeping-the-story",
-        "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-12-10",
+    "lastReviewed": "2026-12-08",
     "officialChecked": "2026-12-10",
     "relatedIds": [
       "memory-context",
