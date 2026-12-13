@@ -9,7 +9,24 @@ for(const p of js)new vm.Script(read(p),{filename:p});
 const env={window:{}};vm.runInNewContext(read("assets/catalog.js"),env);
 const catalog=env.window.GUIDES;if(!Array.isArray(catalog))throw Error("catalog missing");
 const ids=new Set();
-for(const g of catalog){if(ids.has(g.id))throw Error("duplicate id "+g.id);ids.add(g.id);const rel=g.pageUrl.split("/").filter(Boolean).join("/");if(!fs.existsSync(path.join(root,rel,"index.html")))throw Error("missing page "+g.id);}
+function catalogTarget(g){
+  if(typeof g.pageUrl!=="string" || !g.pageUrl.startsWith("/") || g.pageUrl.startsWith("//"))throw Error("invalid local page URL "+g.id);
+  const raw=g.pageUrl.split(/[?#]/,1)[0];
+  let decoded;
+  try{decoded=decodeURIComponent(raw);}catch{throw Error("invalid URL encoding "+g.id);}
+  if(decoded.includes("\\") || decoded.includes("\0") || decoded.split("/").some(part=>part===".."||part==="."))throw Error("unsafe catalog path "+g.id);
+  const rel=decoded.replace(/^\/+/, "");
+  const target=path.resolve(root,rel,raw.endsWith("/")?"index.html":"");
+  if(!target.startsWith(root+path.sep))throw Error("catalog path outside site "+g.id);
+  if(!fs.existsSync(target)||!fs.statSync(target).isFile())throw Error("missing catalog target "+g.id+": "+decoded);
+  return target;
+}
+for(const g of catalog){
+  if(ids.has(g.id))throw Error("duplicate id "+g.id);
+  ids.add(g.id);
+  catalogTarget(g);
+}
+for(const g of catalog)for(const id of g.relatedIds||[])if(!ids.has(id))throw Error("unknown related guide "+g.id+": "+id);
 const favicon="https://spicychatqol.drache.uk/assets/icons/full_icon.jpg";
 const html=walk(".").filter(p=>p.endsWith(".html"));
 for(const p of html)if(!read(p).includes('rel="icon" type="image/jpeg" href="'+favicon+'"'))throw Error("missing favicon "+p);
