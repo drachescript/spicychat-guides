@@ -173,13 +173,15 @@ window.GUIDES=[
         "sourceType": "official"
       }
     ],
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-12",
     "relatedIds": [
       "importing-characters",
       "bot-fields",
       "bot-greetings",
       "test-your-bot",
-      "tagging"
+      "tagging",
+      "genai-generic-bots",
+      "archive-creation-research"
     ],
     "officialChecked": "2026-12-10"
   },
@@ -496,8 +498,10 @@ window.GUIDES=[
     "relatedIds": [
       "genai-generic-bots",
       "bot-creation",
-      "test-your-bot"
-    ]
+      "test-your-bot",
+      "archive-creation-research"
+    ],
+    "lastReviewed": "2026-12-12"
   },
   {
     "id": "genai-generic-bots",
@@ -507,7 +511,7 @@ window.GUIDES=[
     "subsection": "Creator Workflow",
     "status": "needs-review",
     "label": "Community guide",
-    "desc": "Common AI-writing habits to spot before publishing: names, clothing, exaggerated traits, filler likes and token-heavy repetition.",
+    "desc": "Review AI-assisted drafts: deliberate names, Archive name trends, meaningful NPC conflict, traits, appearance, filler and testing.",
     "author": "eldespertando",
     "pageUrl": "/bots/genai-generic-bots/",
     "originalArchive": "/assets/originals/genai-generic-bots.json",
@@ -515,12 +519,23 @@ window.GUIDES=[
       {
         "title": "GPT is ~~not~~ creative: Things to look out for when creating bots with GenAI",
         "url": "https://discord.com/channels/1108377954389594236/1559568458814062652"
+      },
+      {
+        "title": "Archive Names & trends",
+        "url": "https://spicychatarchive.drache.uk/name-trends/"
+      },
+      {
+        "title": "Archive statistics directory (repository)",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/statistics-directory.json"
       }
     ],
     "relatedIds": [
       "ai-assisted-writing",
-      "test-your-bot"
-    ]
+      "test-your-bot",
+      "archive-creation-research",
+      "advanced-character-build"
+    ],
+    "lastReviewed": "2026-12-12"
   },
   {
     "id": "test-your-bot",
@@ -2106,11 +2121,11 @@ window.GUIDES=[
     "subsection": "Extension & APK",
     "status": "reviewed",
     "label": "Independent QoL guide",
-    "desc": "Complete QoL v0.3.12 guide: setup, full and Speed Research Export, creator backups, private reviews, Your Stats, and Android retained tabs.",
+    "desc": "QoL setup and tools, updated release review through v0.3.24 and Android v0.1.79: Persona rules, collections, chat organization, exports and compatibility limits.",
     "pageUrl": "/qol/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-08",
+    "lastReviewed": "2026-12-12",
     "relatedIds": [
       "qol-your-stats",
       "sct-start",
@@ -2195,6 +2210,14 @@ window.GUIDES=[
       {
         "title": "Android retained-tab policy",
         "url": "https://github.com/drachescript/spicychat-qol-android/blob/v0.1.64/android_app/lib/services/android_live_tab_policy.dart"
+      },
+      {
+        "title": "QoL v0.3.24 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.24"
+      },
+      {
+        "title": "Android v0.1.79 release",
+        "url": "https://github.com/drachescript/spicychat-qol-android/releases/tag/v0.1.79"
       }
     ],
     "officialChecked": "2026-11-19"
@@ -2348,11 +2371,11 @@ window.GUIDES=[
     "subsection": "Browsing & Recovery",
     "status": "reviewed",
     "label": "Independent Archive guide",
-    "desc": "Historical records, recovery, Lorebooks, Rulebooks and new Archive creation research.",
+    "desc": "Historical records, recovery, Lorebooks, Rulebooks, name trends and public creation statistics.",
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-08",
+    "lastReviewed": "2026-12-12",
     "relatedIds": [
       "archive-creation-research",
       "archive-for-dummies",
@@ -2406,6 +2429,10 @@ window.GUIDES=[
       {
         "title": "Archive research methodology",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/docs/rulebook-continuity-research.md"
+      },
+      {
+        "title": "Archive statistics directory (repository)",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/statistics-directory.json"
       }
     ]
   },
@@ -2518,17 +2545,18 @@ window.GUIDES=[
     "subsection": "Creation Research",
     "status": "changes-often",
     "label": "Archive guide",
-    "desc": "Read Archive v12 research: token estimates, duplicate text, historical revisions, attachments and safe optimization.",
+    "desc": "Archive v34 research, reference token estimates, field lengths, duplicate text, Lorebook evidence, and recurring public statistics.",
     "pageUrl": "/archive/creation-research/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-12",
     "relatedIds": [
       "dragonscript-qol",
       "archive-guide",
       "sct-assistant",
       "bot-plist-prose",
-      "lorebook-context"
+      "lorebook-context",
+      "genai-generic-bots"
     ],
     "sources": [
       {
@@ -2546,6 +2574,10 @@ window.GUIDES=[
       {
         "title": "Character optimization guide data",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/character-optimization-guide.json"
+      },
+      {
+        "title": "Archive statistics directory (repository)",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/statistics-directory.json"
       }
     ]
   },
