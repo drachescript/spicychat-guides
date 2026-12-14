@@ -535,7 +535,7 @@ window.GUIDES=[
       "archive-creation-research",
       "advanced-character-build"
     ],
-    "lastReviewed": "2026-12-12"
+    "lastReviewed": "2026-12-14"
   },
   {
     "id": "test-your-bot",
@@ -807,9 +807,13 @@ window.GUIDES=[
       {
         "title": "SFW tag-selector reference (date unrecorded)",
         "url": "https://github.com/drachescript/spicychat-guides/blob/main/llm/originals/Tagging%20%26%20Discovery%20LLM%20Guide%20v2.txt"
+      },
+      {
+        "title": "Archive public classification rules",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/public-classification-rules.json"
       }
     ],
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-14",
     "relatedIds": [
       "bot-creation",
       "importing-characters",
@@ -999,10 +1003,14 @@ window.GUIDES=[
       {
         "title": "Archive research plan",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/rulebook-continuity-research-plan.json"
+      },
+      {
+        "title": "QoL v0.3.26 changelog",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.26/CHANGELOG.md"
       }
     ],
     "originalArchive": "/assets/originals/lorebook-basics.json",
-    "lastReviewed": "2026-12-03",
+    "lastReviewed": "2026-12-14",
     "officialChecked": "2026-12-10",
     "relatedIds": [
       "lorebook-advanced",
@@ -1626,6 +1634,10 @@ window.GUIDES=[
       {
         "title": "SpicyChat QoL v0.3.0 release",
         "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.0"
+      },
+      {
+        "title": "QoL v0.3.26 changelog",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.26/CHANGELOG.md"
       }
     ],
     "kind": "human",
@@ -1637,7 +1649,7 @@ window.GUIDES=[
       "lorebook-context",
       "persona-basics"
     ],
-    "lastReviewed": "2026-12-03"
+    "lastReviewed": "2026-12-14"
   },
   {
     "id": "hunter-multi-character-llm-guide-v3",
@@ -2121,11 +2133,11 @@ window.GUIDES=[
     "subsection": "Extension & APK",
     "status": "reviewed",
     "label": "Independent QoL guide",
-    "desc": "QoL setup and tools, updated release review through v0.3.24 and Android v0.1.79: Persona rules, collections, chat organization, exports and compatibility limits.",
+    "desc": "QoL v0.3.26 and Android v0.1.81: Persona Manager, collections, organization, Lorebook replacement, exports and compatibility.",
     "pageUrl": "/qol/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-12",
+    "lastReviewed": "2026-12-14",
     "relatedIds": [
       "qol-your-stats",
       "sct-start",
@@ -2218,6 +2230,14 @@ window.GUIDES=[
       {
         "title": "Android v0.1.79 release",
         "url": "https://github.com/drachescript/spicychat-qol-android/releases/tag/v0.1.79"
+      },
+      {
+        "title": "QoL v0.3.26 changelog",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.26/CHANGELOG.md"
+      },
+      {
+        "title": "Android v0.1.81 changelog",
+        "url": "https://github.com/drachescript/spicychat-qol-android/blob/v0.1.81/android-CHANGELOG.md"
       }
     ],
     "officialChecked": "2026-11-19"
@@ -2371,11 +2391,11 @@ window.GUIDES=[
     "subsection": "Browsing & Recovery",
     "status": "reviewed",
     "label": "Independent Archive guide",
-    "desc": "Historical records, recovery, Lorebooks, Rulebooks, name trends and public creation statistics.",
+    "desc": "Historical records, recovery, Lorebooks, Rulebooks, name trends and expanded public statistics.",
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-12",
+    "lastReviewed": "2026-12-14",
     "relatedIds": [
       "archive-creation-research",
       "archive-for-dummies",
@@ -2545,11 +2565,11 @@ window.GUIDES=[
     "subsection": "Creation Research",
     "status": "changes-often",
     "label": "Archive guide",
-    "desc": "Archive v34 research, reference token estimates, field lengths, duplicate text, Lorebook evidence, and recurring public statistics.",
+    "desc": "Archive v37 research, field length distributions, reference tokens, Lorebook evidence and recurring statistics.",
     "pageUrl": "/archive/creation-research/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-12",
+    "lastReviewed": "2026-12-14",
     "relatedIds": [
       "dragonscript-qol",
       "archive-guide",
@@ -2578,6 +2598,18 @@ window.GUIDES=[
       {
         "title": "Archive statistics directory (repository)",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/statistics-directory.json"
+      },
+      {
+        "title": "Creation Assistant aggregate research summary",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/creation-assistant/research-summary.json"
+      },
+      {
+        "title": "Public classification rules",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/public-classification-rules.json"
+      },
+      {
+        "title": "Language evidence palette",
+        "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/language-palette.json"
       }
     ]
   },
@@ -2797,7 +2829,7 @@ window.GUIDES=[
   {
     "id": "qol-your-stats",
     "title": "Your Stats — Activity, History & Personal Statistics",
-    "desc": "Your Stats v0.3.12: retained history, observed generations, private reviews, conversation statuses, account-specific imports and privacy.",
+    "desc": "Your Stats v0.3.26: seven tabs, coverage, retained history, observed generations, model timelines and privacy-safe imports.",
     "kind": "human",
     "section": "qol",
     "subsection": "Statistics & History",
@@ -2806,7 +2838,7 @@ window.GUIDES=[
     "pageUrl": "/qol/your-stats/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-08",
+    "lastReviewed": "2026-12-14",
     "relatedIds": [
       "dragonscript-qol",
       "archive-for-dummies",
@@ -2833,6 +2865,14 @@ window.GUIDES=[
       {
         "title": "Your Stats v0.3.12 interface",
         "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.12/your-stats.html"
+      },
+      {
+        "title": "Your Stats v0.3.26 interface",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.26/your-stats.html"
+      },
+      {
+        "title": "QoL v0.3.26 changelog",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.26/CHANGELOG.md"
       }
     ]
   }
