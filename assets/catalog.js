@@ -2133,11 +2133,11 @@ window.GUIDES=[
     "subsection": "Extension & APK",
     "status": "reviewed",
     "label": "Independent QoL guide",
-    "desc": "QoL v0.3.26 and Android v0.1.81: Persona Manager, collections, organization, Lorebook replacement, exports and compatibility.",
+    "desc": "QoL v0.3.33, APK v0.1.89 and Toolkit v1.3.8: For You, shared scanner, collections, Persona IDs, exports and compatibility.",
     "pageUrl": "/qol/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-14",
+    "lastReviewed": "2026-12-23",
     "relatedIds": [
       "qol-your-stats",
       "sct-start",
@@ -2238,6 +2238,18 @@ window.GUIDES=[
       {
         "title": "Android v0.1.81 changelog",
         "url": "https://github.com/drachescript/spicychat-qol-android/blob/v0.1.81/android-CHANGELOG.md"
+      },
+      {
+        "title": "QoL v0.3.33 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.33"
+      },
+      {
+        "title": "Android v0.1.89 release",
+        "url": "https://github.com/drachescript/spicychat-qol-android/releases/tag/v0.1.89"
+      },
+      {
+        "title": "Toolkit Firefox release history",
+        "url": "https://addons.mozilla.org/en-GB/firefox/addon/s-ai-toolkit/versions/"
       }
     ],
     "officialChecked": "2026-11-19"
@@ -2391,11 +2403,11 @@ window.GUIDES=[
     "subsection": "Browsing & Recovery",
     "status": "reviewed",
     "label": "Independent Archive guide",
-    "desc": "Historical records, recovery, Lorebooks, Rulebooks, name trends and expanded public statistics.",
+    "desc": "Public historical records, recovery, 27 statistics datasets and bounded QoL recommendation coverage.",
     "pageUrl": "/archive/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-14",
+    "lastReviewed": "2026-12-23",
     "relatedIds": [
       "archive-creation-research",
       "archive-for-dummies",
@@ -2453,6 +2465,18 @@ window.GUIDES=[
       {
         "title": "Archive statistics directory (repository)",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/statistics-directory.json"
+      },
+      {
+        "title": "Live statistics directory",
+        "url": "https://spicychatarchive.drache.uk/data/statistics-directory.json"
+      },
+      {
+        "title": "For You public coverage",
+        "url": "https://spicychatarchive.drache.uk/data/qol-foryou-stats.json"
+      },
+      {
+        "title": "Current manifest",
+        "url": "https://spicychatarchive.drache.uk/data/manifest.json"
       }
     ]
   },
@@ -2565,11 +2589,11 @@ window.GUIDES=[
     "subsection": "Creation Research",
     "status": "changes-often",
     "label": "Archive guide",
-    "desc": "Archive v37 research, field length distributions, reference tokens, Lorebook evidence and recurring statistics.",
+    "desc": "Archive v59: complete stored-shard pass, field lengths, reference tokens, public recommendation evidence and limitations.",
     "pageUrl": "/archive/creation-research/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-14",
+    "lastReviewed": "2026-12-23",
     "relatedIds": [
       "dragonscript-qol",
       "archive-guide",
@@ -2610,6 +2634,14 @@ window.GUIDES=[
       {
         "title": "Language evidence palette",
         "url": "https://github.com/drachescript/spicychat-archive/blob/main/data/language-palette.json"
+      },
+      {
+        "title": "Live statistics directory",
+        "url": "https://spicychatarchive.drache.uk/data/statistics-directory.json"
+      },
+      {
+        "title": "For You public coverage",
+        "url": "https://spicychatarchive.drache.uk/data/qol-foryou-stats.json"
       }
     ]
   },
@@ -2829,7 +2861,7 @@ window.GUIDES=[
   {
     "id": "qol-your-stats",
     "title": "Your Stats — Activity, History & Personal Statistics",
-    "desc": "Your Stats v0.3.26: seven tabs, coverage, retained history, observed generations, model timelines and privacy-safe imports.",
+    "desc": "Your Stats v0.3.33: resumable scanner, evidence coverage, verified clone separation, memory counts and private sync.",
     "kind": "human",
     "section": "qol",
     "subsection": "Statistics & History",
@@ -2838,7 +2870,7 @@ window.GUIDES=[
     "pageUrl": "/qol/your-stats/",
     "sourceType": "community",
     "originalLinksOnly": true,
-    "lastReviewed": "2026-12-14",
+    "lastReviewed": "2026-12-23",
     "relatedIds": [
       "dragonscript-qol",
       "archive-for-dummies",
@@ -2873,6 +2905,10 @@ window.GUIDES=[
       {
         "title": "QoL v0.3.26 changelog",
         "url": "https://github.com/drachescript/spicychat-qol-extension/blob/v0.3.26/CHANGELOG.md"
+      },
+      {
+        "title": "QoL v0.3.33 release",
+        "url": "https://github.com/drachescript/spicychat-qol-extension/releases/tag/v0.3.33"
       }
     ]
   }
